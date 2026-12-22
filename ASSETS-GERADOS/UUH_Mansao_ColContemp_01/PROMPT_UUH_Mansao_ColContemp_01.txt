@@ -1,0 +1,51 @@
+TITLE / BUILDING MODEL: Casarão Híbrido Paulista Colonial-Contemporâneo (Modelo: UUH_Mansao_ColContemp_01 — Osasco/SP ~1,200 m² Lot)
+
+Architectural floor plan, modular 3D asset breakdown, and isometric cutaway concept of a high-end Brazilian hybrid mansion in the São Paulo / Osasco metropolitan area (~1,200 m² lot), blending a restored historic Paulista Colonial front house with a contemporary metropolitan luxury rear extension.
+
+STYLE & ORNAMENTS:
+- Front colonial wing (South): thick whitewashed masonry walls, gray stone base plinth, dark hardwood roof eaves with carved wooden rafters (cachorros), aged clay barrel roof tiles (capa e canal) in hipped roof, stone-framed wooden sash windows (guilhotina) painted deep teal with wrought-iron grilles on ground floor, front covered veranda (alpendre) supported by smooth Tuscan columns over a low stone wall.
+- Rear contemporary extension (North): exposed board-formed concrete cantilevered flat slabs, floor-to-ceiling black anodized aluminum sliding glass doors, vertical moving cumaru wood brise-soleil louvers, geometric gray concrete cobogó screens on side walls, frameless laminated glass balcony railings.
+
+MODULAR 3D PIECES & MATERIAL/UV SEPARATION (each element modeled as an independent mesh with dedicated geometry and PBR texture slot):
+- Structural Walls & Plinths:
+  1. `Wall_Colonial_Whitewash`: thick beveled masonry blocks (matte lime plaster, subtle trowel relief, ambient occlusion at base).
+  2. `Plinth_Colonial_Stone`: rough-hewn gray stone foundation band wrapping the colonial perimeter.
+  3. `Slab_Contemporary_Concrete`: flat cantilevered concrete slabs with exposed board-formed wood grain imprint.
+  4. `Wall_Cobogo_Screen`: modular geometric hollow concrete blocks (instanceable array for side walls).
+- Roof & Framing:
+  5. `Roof_Colonial_ClayTiles`: curved barrel tile ridges (capa e canal) in weathered terracotta clay with moss variation.
+  6. `Roof_Eaves_Cachorros`: individually sculpted dark hardwood rafters (peroba/ipê) protruding beneath the eaves.
+  7. `Roof_Truss_Attic`: exposed interlocking timber trusses inside the colonial attic.
+  8. `Roof_Flat_SolarPanels`: recessed dark photovoltaic glass panels with thin metallic frames on the contemporary roof.
+- Columns, Archways & Railings:
+  9. `Column_Tuscan_Veranda`: smooth cylindrical shafts with molded base plinths and Doric/Tuscan capitals in painted stone.
+  10. `Arch_Interior_Transition`: carved stone/plaster semicircular portal dividing the colonial foyer from the contemporary living room.
+  11. `Railing_WroughtIron_Grille`: thin black metallic bars with subtle hammered texture for colonial window grilles and front fencing.
+  12. `Railing_Glass_Frameless`: transparent laminated glass sheets anchored by minimal stainless steel spider clamps/spigots.
+- Doors, Windows & Shading:
+  13. `Window_Colonial_Sash`: separate carved stone casing, deep teal painted wooden frame, multi-pane glass, and sliding guillotine sash.
+  14. `Door_Main_Colonial`: recessed double-leaf paneled hardwood door with brass hardware.
+  15. `Door_Sliding_Glass_Contemporary`: slim black anodized aluminum perimeter frames with large clear reflective glass panels on tracks.
+  16. `Brise_Cumaru_Louvers`: array of slender vertical pivoting hardwood slats in warm cumaru tone.
+- Floors & Exterior Surfaces:
+  17. `Floor_Peroba_Hardwood`: interlocking warm honey-brown wooden floorboards (colonial wing).
+  18. `Floor_Concrete_Polished`: seamless satin-finish gray troweled concrete (contemporary living/dining).
+  19. `Deck_Cumaru_Slats`: spaced exterior wood planks with bevel edges around the pool.
+  20. `Pool_Basalt_Edge`: dark matte volcanic basalt coping stones framing a glossy animated water surface.
+  21. `Walkway_SaoTome_Stone`: irregular flat quartzite pavers laid across the tropical front garden.
+  22. `Wall_Moledo_Front`: chunky stacked rustic moledo stone segments beneath the iron fence.
+- Site Props & Landscape:
+  23. `Foliage_Tropical_Palms`: separated trunk meshes and alpha-cutout palm frond cards (juçara palms, monstera, philodendrons).
+  24. `Court_MultiSport_Floor`: textured acrylic sports coating with crisp painted boundary lines and black chain-link mesh fence.
+
+SITE PLAN:
+- Front low moledo stone wall with black iron fence, central pedestrian gate aligned to the veranda, west vehicular gate with ramp leading to a semi-basement garage. Tropical garden with native palms and São Tomé stone walkway in front; narrow side service corridor (East); shallow reflecting pool along the west glass facade. Rear leisure area (North) featuring cumaru wood deck, rectangular basalt-edged swimming pool, covered gourmet pavilion with BBQ, and a compact multi-sport court tucked into the northeast corner.
+
+MULTI-FLOOR TOPOLOGY (vertically aligned cores: Main Stair E1 & Elevator EL1 at Center-West; Service Stair E2 at East):
+1. Basement (Subsolo): 4-5 car garage, wine cellar/storage (NW), technical pump room (N), service suite with high ventilation window (E), transition hall connecting to E1, EL1, and E2.
+2. Ground Floor (Térreo): Front veranda leading to colonial foyer and library/office (S/SE) with peroba hardwood floors; interior transition archway opening to double-height contemporary living and dining room (C/N) with polished concrete floor, full glass walls opening to pool deck and reflecting pool; integrated kitchen with island (E/NE) opening to service corridor, powder room under central hall.
+3. First Floor (1º Pavimento): Central gallery/mezzanine overlooking living room via glass railing; North contemporary master suite with cantilevered brise balcony, walk-in closet, skylight bathroom; two side suites (W/E) with colonial sash windows; South intimate TV room directly above front veranda with 3 aligned sash windows; small linen room connected to E2.
+4. Attic / Roof (Sótão): Accessible only via E2 over the colonial wing for water tanks, HVAC units, and storage beneath exposed timber trusses; flat roof over contemporary north wing with recessed solar panels.
+
+COHERENT FLOW & LIGHTING:
+Clear separation between social and service circulation, multiple loop paths around the lot, axial sightline from the front colonial door straight through to the contemporary glass living room and rear pool. All windows face exterior walls or garden setbacks. Architectural drafting precision, clean room labels, scale proportions, realistic Brazilian materials, clean topology separation for UV texturing, and natural daylight.
