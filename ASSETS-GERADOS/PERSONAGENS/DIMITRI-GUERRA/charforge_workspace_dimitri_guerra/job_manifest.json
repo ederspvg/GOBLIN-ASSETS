@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "project_id": "proj_1797990263819",
+  "project_id": "proj_1798160623973",
   "slug": "dimitri_guerra",
   "character_name": "DIMITRI-GUERRA",
   "art_style": "noir_comic",
@@ -12,5 +12,5 @@
   "kits_count": 0,
   "accessories_count": 6,
   "export_godot": true,
-  "created_at": "2026-12-23T02:08:34.417Z"
+  "created_at": "2026-12-25T19:08:26.539Z"
 }

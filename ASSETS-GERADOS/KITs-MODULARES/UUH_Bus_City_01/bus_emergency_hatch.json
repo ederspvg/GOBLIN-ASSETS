@@ -1,0 +1,21 @@
+{
+  "$nota": "EXEMPLO canonico do schema GOBLIN-SCENE-3D (portado do ModeloJson/PecaModelo do GOBLIN-SCENE-STUDIO). Coordenadas: METROS, origem no centro do modelo no piso (y=0), Y para cima, traseira em -Z (frente em +Z). posicao_m = CENTRO da peca. dimensoes_m = [largura_x, altura_y, profundidade_z] (cilindro/cone: [diametro, altura, diametro]; torus: [diam_externo, diam_tubo, diam_externo]). pivo_local [0,0,0] = centro.",
+  "modelo_id": "uuh_bus_city_01_emergency_hatch",
+  "titulo": "Onibus Urbano Modular - 04 Alcapoes de Emergencia no Teto (2x)",
+  "categoria": "veiculo",
+  "estilo_referencia": "onibus urbano brasileiro contemporaneo, 2D Cartoon Noir, alcapoes de teto em fibra e borracha com pivo traseiro articulavel",
+  "dimensoes_totais_m": {"largura_x": 0.75, "altura_y": 0.14, "profundidade_z": 7.65},
+  "escala_referencia": "1 unidade = 1 metro; montados sobre teto_central (topo em Y=3.15m), um a frente (Z=+3.45m) e outro atras (Z=-3.45m) do ar-condicionado",
+  "materiais": [
+    {"id": "carena_alcapao", "nome": "Tampa de fibra do alcapao", "descricao_textura": "fibra pintada off-white/azul-urbano com fuligem nas bordas, linhas de moldagem e risco leve", "cor_base_hex": "#dce1e6", "roughness": 0.55, "metalness": 0.12, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "painted_metal", "weathering": 0.40, "grainScale": 1.0},
+    {"id": "moldura_borracha", "nome": "Moldura de vedacao preta", "descricao_textura": "borracha espessa fosca ao redor do vao do alcapao", "cor_base_hex": "#16181b", "roughness": 0.90, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "rubber", "weathering": 0.45},
+    {"id": "metal_alavanca", "nome": "Ferragem e dobradica vermelha/escura", "descricao_textura": "aco pintado vermelho-emergencia gasto com marcas de uso e leve oxidacao", "cor_base_hex": "#a82424", "roughness": 0.50, "metalness": 0.65, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "painted_metal", "weathering": 0.35, "grainScale": 1.0},
+    {"id": "vidro_alcapao", "nome": "Visor translucido fume", "descricao_textura": "acrilico/vidro fume translucido com riscos leves", "cor_base_hex": "#283640", "roughness": 0.12, "metalness": 0.05, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "glass", "weathering": 0.25}
+  ],
+  "decals": [
+    {"id": "decal_emergencia_diant", "alvo_peca_id": "tampa_alcapao_diant", "tipo": "placa", "texto_ou_descricao": "SAIDA DE EMERGENCIA", "posicao_local": [0.0, -0.025, 0.0], "rotacao_deg": [90, 0, 0], "escala": [0.46, 0.12, 0.02]},
+    {"id": "decal_emergencia_tras", "alvo_peca_id": "tampa_alcapao_tras", "tipo": "placa", "texto_ou_descricao": "SAIDA DE EMERGENCIA", "posicao_local": [0.0, -0.025, 0.0], "rotacao_deg": [90, 0, 0], "escala": [0.46, 0.12, 0.02]}
+  ],
+  "pecas": [
+    {"id": "moldura_alcapao_diant", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 3.17, 3.45], "rotacao_deg": [0, 0, 0], "dimensoes_m": [0.75, 0.05, 0.75], "pivo_local": [0, 0, 0], "material_id": "moldura_borracha", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "tampa_alcapao_diant", "parent_id": "moldura_alcapao_diant", "tipo_primitiva": "box", "funcao": "articulada", "posicao_m": [0.0, 3.22, 3.45
