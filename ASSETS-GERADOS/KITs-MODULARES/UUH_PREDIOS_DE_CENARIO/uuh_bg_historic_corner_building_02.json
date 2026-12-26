@@ -1,0 +1,157 @@
+{
+  "$nota": "Schema GOBLIN-SCENE-3D. Coordenadas: METROS, origem no centro do piso (y=0), Y para cima, frente em +Z. posicao_m = CENTRO da peca. dimensoes_m = [largura_x, altura_y, profundidade_z] (cilindro/cone: [diametro, altura, diametro]). pivo_local [0,0,0] = centro. Modelo exterior decorativo de fundo (sem interior) baseado no edificio historico de esquina anexo (The Dun Building): planta retangular esguia, embasamento em pedra com dois portais frontais e oculares ornamentados, mezanino de janelas baixas, corpo central de 4 andares com grandes arcos plenos emoldurando janelas escuras, pavimentos superiores de 3 andares com cornijas horizontais e coroamento em cornija projetada/beiral metalico escuro. Materiais mapeados exclusivamente para o pack TEXTURAS URBANAS.",
+  "modelo_id": "uuh_bg_historic_corner_building_02",
+  "titulo": "Edificio Historico de Esquina com Arcos (Modelo Dun Building) - Fachada Externa",
+  "categoria": "edificacao_fundo",
+  "estilo_referencia": "edificio comercial historico estilo Romanico/Renascenca italiana de esquina, 2D Cartoon Noir",
+  "dimensoes_totais_m": {"largura_x": 14.4, "altura_y": 38.0, "profundidade_z": 22.8},
+  "escala_referencia": "1 unidade = 1 metro; base em Y=0.0m, topo do beiral/cornija superior em Y=38.0m",
+  "materiais": [
+    {
+      "id": "mat_pedra_calcario_base",
+      "arquivo_textura": "pedra_calcario_base_predio_ref01.png",
+      "nome": "Alvenaria de Pedra Calcária Neoclássica (Base de Prédios)",
+      "descricao_textura": "Blocos de pedra calcária cinza-bege com juntas horizontais rústicas para o rodapé/plinto inferior e molduras de base.",
+      "roughness": 0.88,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_tijolo_palha_corpo",
+      "arquivo_textura": "tijolo_palha_fachada_historico_ref01.png",
+      "nome": "Tijolo Amarelo-Palha / Calcário (Fachada Histórica)",
+      "descricao_textura": "Tijolo histórico creme-palha e ocre claro em amarração corrida, com argamassa escura e escorridos de chuva para toda a fachada principal.",
+      "roughness": 0.90,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_tijolo_historico_terracota",
+      "arquivo_textura": "tijolo_fachada_historico_urbano_ref01.png",
+      "nome": "Tijolo Histórico Envelhecido (Terracota / Ocre)",
+      "descricao_textura": "Tijolo terracota/ocre envelhecido para contrastar em faixas horizontais, frisos de coroamento e detalhes de arcos.",
+      "roughness": 0.90,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_pintura_reboco_molduras",
+      "arquivo_textura": "pintura_reboco_predio_urbano_ref01.png",
+      "nome": "Pintura / Reboco Descascado (Creme / Calcário Envelhecido)",
+      "descricao_textura": "Reboco creme descascado com manchas cinzas para cornijas horizontais, óculos ornamentados, peitoris e cimalhas.",
+      "roughness": 0.90,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_madeira_escura_portais",
+      "arquivo_textura": "madeira_fachada_comercio_urbano_ref01.png",
+      "nome": "Madeira Escura de Comércio / Fachada Histórica",
+      "descricao_textura": "Tábuas verticais envelhecidas de madeira escura para as portas recuadas dos dois portais de entrada e esquadrias principais.",
+      "roughness": 0.85,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_vidro_historico",
+      "arquivo_textura": "vidro_janelas_predio_historico_ref01.png",
+      "nome": "Janelas de Prédio Histórico (Esquadria Bronze/Preto)",
+      "descricao_textura": "Grade de janelas históricas com esquadrias bronze-preto e vidro azul-ardósia empoeirado. Usar máscara de emissão âmbar à noite.",
+      "roughness": 0.15,
+      "metalness": 0.2,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_vitrine_terreo",
+      "arquivo_textura": "vitrine_comercio_terreo_urbano_ref01.png",
+      "nome": "Vitrine de Comércio de Térreo (Vidro e Esquadria Metálica)",
+      "descricao_textura": "Vitrines amplas de térreo com esquadrias metálicas escuras, reflexos diagonais e profundidade escura.",
+      "roughness": 0.12,
+      "metalness": 0.3,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_metal_preto_beiral",
+      "arquivo_textura": "metal_preto_painel_industrial_urbano_ref01.png",
+      "nome": "Metal Preto Rebitado (Painel Industrial com Grade)",
+      "descricao_textura": "Aço preto-grafite fosco com rebites e desgaste para o beiral/cornija metálica saliente do topo e grades dos óculos.",
+      "roughness": 0.52,
+      "metalness": 0.72,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_concreto_cobertura",
+      "arquivo_textura": "cimento_concreto_predio_urbano_ref01.png",
+      "nome": "Concreto Arquitetônico / Brutalista (Fachadas e Viadutos)",
+      "descricao_textura": "Concreto frio com juntas horizontais e manchas de chuva para a laje superior de cobertura.",
+      "roughness": 0.88,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    }
+  ],
+  "decals": [],
+  "pecas": [
+    {"id": "rodape_plinto_pedra", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 0.8, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [13.2, 1.6, 21.6], "pivo_local": [0, 0, 0], "material_id": "mat_pedra_calcario_base", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_bloco_principal", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 5.1, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [12.8, 7.0, 21.2], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_vitrine_frente", "parent_id": "terreo_bloco_principal", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 4.6, 10.62], "rotacao_deg": [0, 0, 0], "dimensoes_m": [3.2, 5.8, 0.16], "pivo_local": [0, 0, 0], "material_id": "mat_vitrine_terreo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_vitrine_dir", "parent_id": "terreo_bloco_principal", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [6.42, 4.8, 0.0], "rotacao_deg": [0, 90, 0], "dimensoes_m": [16.8, 5.6, 0.16], "pivo_local": [0, 0, 0], "material_id": "mat_vitrine_terreo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_vitrine_esq", "parent_id": "terreo_bloco_principal", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [-6.42, 4.8, 0.0], "rotacao_deg": [0, -90, 0], "dimensoes_m": [16.8, 5.6, 0.16], "pivo_local": [0, 0, 0], "material_id": "mat_vitrine_terreo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_portal_esq_moldura", "parent_id": "terreo_bloco_principal", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [-3.8, 3.8, 10.85], "rotacao_deg": [0, 0, 0], "dimensoes_m": [2.8, 5.6, 0.7], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_portal_esq_porta", "parent_id": "terreo_portal_esq_moldura", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [-3.8, 3.1, 10.58], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.8, 4.2, 0.18], "pivo_local": [0, 0, 0], "material_id": "mat_madeira_escura_portais", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_portal_esq_oculo", "parent_id": "terreo_portal_esq_moldura", "tipo_primitiva": "torus", "funcao": "ornamento", "posicao_m": [-3.8, 6.2, 10.95], "rotacao_deg": [90, 0, 0], "dimensoes_m": [1.6, 0.25, 1.6], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_portal_dir_moldura", "parent_id": "terreo_bloco_principal", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [3.8, 3.8, 10.85], "rotacao_deg": [0, 0, 0], "dimensoes_m": [2.8, 5.6, 0.7], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_portal_dir_porta", "parent_id": "terreo_portal_dir_moldura", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [3.8, 3.1, 10.58], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.8, 4.2, 0.18], "pivo_local": [0, 0, 0], "material_id": "mat_madeira_escura_portais", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "terreo_portal_dir_oculo", "parent_id": "terreo_portal_dir_moldura", "tipo_primitiva": "torus", "funcao": "ornamento", "posicao_m": [3.8, 6.2, 10.95], "rotacao_deg": [90, 0, 0], "dimensoes_m": [1.6, 0.25, 1.6], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "cornija_acima_terreo", "parent_id": "", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.0, 8.9, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [13.6, 0.6, 22.0], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+
+    {"id": "mezanino_bloco", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 10.7, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [12.6, 3.0, 21.0], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "mezanino_janelas_frente", "parent_id": "mezanino_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 10.7, 10.52], "rotacao_deg": [0, 0, 0], "dimensoes_m": [10.8, 1.8, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "mezanino_janelas_tras", "parent_id": "mezanino_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 10.7, -10.52], "rotacao_deg": [0, 180, 0], "dimensoes_m": [10.8, 1.8, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "mezanino_janelas_dir", "parent_id": "mezanino_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [6.32, 10.7, 0.0], "rotacao_deg": [0, 90, 0], "dimensoes_m": [18.4, 1.8, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "mezanino_janelas_esq", "parent_id": "mezanino_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [-6.32, 10.7, 0.0], "rotacao_deg": [0, -90, 0], "dimensoes_m": [18.4, 1.8, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "cornija_acima_mezanino", "parent_id": "", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.0, 12.5, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [13.4, 0.6, 21.8], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_historico_terracota", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+
+    {"id": "corpo_arcos_bloco", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 20.0, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [12.4, 14.4, 20.8], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_janelas_frente", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 19.6, 10.42], "rotacao_deg": [0, 0, 0], "dimensoes_m": [10.6, 13.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_janelas_tras", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 19.6, -10.42], "rotacao_deg": [0, 180, 0], "dimensoes_m": [10.6, 13.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_janelas_dir", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [6.22, 19.6, 0.0], "rotacao_deg": [0, 90, 0], "dimensoes_m": [18.2, 13.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_janelas_esq", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [-6.22, 19.6, 0.0], "rotacao_deg": [0, -90, 0], "dimensoes_m": [18.2, 13.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_arco_frente", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "torus", "funcao": "ornamento", "posicao_m": [0.0, 23.6, 10.48], "rotacao_deg": [90, 0, 0], "dimensoes_m": [6.2, 0.55, 6.2], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_arco_dir_01", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "torus", "funcao": "ornamento", "posicao_m": [6.28, 23.6, 3.8], "rotacao_deg": [90, 90, 0], "dimensoes_m": [6.0, 0.55, 6.0], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_arco_dir_02", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "torus", "funcao": "ornamento", "posicao_m": [6.28, 23.6, -3.8], "rotacao_deg": [90, 90, 0], "dimensoes_m": [6.0, 0.55, 6.0], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_pilastra_no", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [-6.2, 20.0, 10.4], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.3, 14.4, 1.3], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_pilastra_ne", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [6.2, 20.0, 10.4], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.3, 14.4, 1.3], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_pilastra_so", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [-6.2, 20.0, -10.4], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.3, 14.4, 1.3], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_pilastra_se", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [6.2, 20.0, -10.4], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.3, 14.4, 1.3], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "oculo_canto_sup_frente", "parent_id": "corpo_arcos_bloco", "tipo_primitiva": "torus", "funcao": "ornamento", "posicao_m": [4.4, 25.0, 10.5], "rotacao_deg": [90, 0, 0], "dimensoes_m": [1.7, 0.25, 1.7], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_beiral", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "cornija_acima_arcos", "parent_id": "", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.0, 27.5, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [13.2, 0.6, 21.6], "pivo_local": [0, 0, 0], "material_id": "mat_pintura_reboco_molduras", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+
+    {"id": "topo_andares_bloco", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 32.0, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [12.4, 8.4, 20.8], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_palha_corpo", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "topo_janelas_frente", "parent_id": "topo_andares_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 31.8, 10.42], "rotacao_deg": [0, 0, 0], "dimensoes_m": [10.6, 7.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "topo_janelas_tras", "parent_id": "topo_andares_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [0.0, 31.8, -10.42], "rotacao_deg": [0, 180, 0], "dimensoes_m": [10.6, 7.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "topo_janelas_dir", "parent_id": "topo_andares_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [6.22, 31.8, 0.0], "rotacao_deg": [0, 90, 0], "dimensoes_m": [18.2, 7.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "topo_janelas_esq", "parent_id": "topo_andares_bloco", "tipo_primitiva": "box", "funcao": "fachada", "posicao_m": [-6.22, 31.8, 0.0], "rotacao_deg": [0, -90, 0], "dimensoes_m": [18.2, 7.0, 0.14], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_historico", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "friso_coroamento_terracota", "parent_id": "", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.0, 36.5, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [13.0, 0.9, 21.4], "pivo_local": [0, 0, 0], "material_id": "mat_tijolo_historico_terracota", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "beiral_metalico_superior", "parent_id": "", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.0, 37.35, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [14.4, 0.85, 22.8], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_beiral", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "laje_cobertura_concreto", "parent_id": "beiral_metalico_superior", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 37.85, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [12.4, 0.3, 20.8], "pivo_local": [0, 0, 0], "material_id": "mat_concreto_cobertura", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}}
+  ],
+  "fluxo_e_level_design": {
+    "entradas_saidas": ["nenhuma (edificacao decorativa de fundo sem interior)"],
+    "alinhamento_vertical": "base em Y=0.0m, topo da laje superior em Y=38.0m",
+    "colisao_sugerida": "box"
+  },
+  "instrucoes_agentes": {
+    "blender_python": "builder generico tools/goblin_scene_3d/build_glb.py le este JSON direto; nao gerar interior",
+    "godot_4": "importar o GLB como objeto estatico de fundo; configurar UV tiling adequado e mascara de emissao noturna em mat_vidro_historico",
+    "ia_pura_prompt": "edificio historico de esquina (14.4x38x22.8 m) estilo The Dun Building: base em pedra calcario, dois portais frontais em madeira escura com oculares ornamentados, vitrines amplas no terreo, corpo em tijolo palha com grandes arcos plenos em reboco, faixas em tijolo terracota, janelas historicas e beiral superior saliente em metal preto rebitado"
+  }
+}

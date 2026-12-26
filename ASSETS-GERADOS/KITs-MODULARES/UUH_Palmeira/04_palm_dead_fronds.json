@@ -1,0 +1,19 @@
+{
+  "$nota": "EXEMPLO canonico do schema GOBLIN-SCENE-3D (portado do ModeloJson/PecaModelo do GOBLIN-SCENE-STUDIO). Coordenadas: METROS, origem no centro do modelo no piso (y=0), Y para cima, traseira em -Z (frente em +Z). posicao_m = CENTRO da peca. dimensoes_m = [largura_x, altura_y, profundidade_z] (cilindro/cone: [diametro, altura, diametro]; torus: [diam_externo, diam_tubo, diam_externo]). pivo_local [0,0,0] = centro.",
+  "modelo_id": "uuh_palm_organic_01_dead_fronds",
+  "titulo": "Palmeira Organica Tropical - 04 Folhas Secas Pendentes (2x)",
+  "categoria": "vegetacao",
+  "estilo_referencia": "palmeira tropical brasileira organica, 2D Cartoon Noir, folhas secas marrom-palha pendentes coladas abaixo da bainha verde",
+  "dimensoes_totais_m": {"largura_x": 0.90, "altura_y": 2.40, "profundidade_z": 0.90},
+  "escala_referencia": "1 unidade = 1 metro; fixadas logo abaixo de crownshaft_collar_base em [-0.10, 8.38, -0.08], caidas quase verticalmente (-80 a -86 graus)",
+  "materiais": [
+    {"id": "tex_palm_frond_dead", "nome": "Folha seca pendente", "descricao_textura": "marrom-palha acinzentado (#6a523a a #4a3b2c) com bordas fibrosas, rasgadas e retorcidas, alpha cutout", "cor_base_hex": "#6a523a", "roughness": 0.92, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "wood", "weathering": 0.80, "grainScale": 1.6},
+    {"id": "tex_palm_rachis_dry", "nome": "Talo seco / raquis", "descricao_textura": "fibra lenhosa seca marrom-escuro (#4a3b2c) com rachaduras longitudinais", "cor_base_hex": "#4a3b2c", "roughness": 0.90, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "wood", "weathering": 0.75, "grainScale": 1.5}
+  ],
+  "decals": [],
+  "pecas": [
+    {"id": "fronde_seca_01_raiz", "parent_id": "", "tipo_primitiva": "cylinder", "funcao": "estrutural", "posicao_m": [-0.24, 8.12, -0.02], "rotacao_deg": [-82, 35, 0], "dimensoes_m": [0.045, 0.58, 0.045], "pivo_local": [0, 0.29, 0], "material_id": "tex_palm_rachis_dry", "articulacao": {"tipo": "rotacao_dobradica", "eixo": "x", "min": -12, "max": 12, "label": "Vento Folha Seca 01"}},
+    {"id": "fronde_seca_01_seg1", "parent_id": "fronde_seca_01_raiz", "tipo_primitiva": "plane", "funcao": "ornamento", "posicao_m": [-0.30, 7.62, 0.05], "rotacao_deg": [-84, 35, 8], "dimensoes_m": [0.46, 0.02, 0.92], "pivo_local": [0, 0, -0.46], "material_id": "tex_palm_frond_dead", "articulacao": {"tipo": "fixa", "eixo": "x", "min": 0, "max": 0, "label": "segmento medio dobrado em V fechado"}, "encaixe": {"alvo_id": "fronde_seca_01_raiz", "face": "baixo", "offset_m": [-0.06, -0.50, 0.07], "modo": "embutir"}},
+    {"id": "fronde_seca_01_seg2", "parent_id": "fronde_seca_01_seg1", "tipo_primitiva": "plane", "funcao": "ornamento", "posicao_m": [-0.32, 6.72, 0.08], "rotacao_deg": [-86, 40, -6], "dimensoes_m": [0.18, 0.02, 0.90], "pivo_local": [0, 0, -0.45], "material_id": "tex_palm_frond_dead", "articulacao": {"tipo": "fixa", "eixo": "x", "min": 0, "max": 0, "label": "ponta seca afilada"}, "encaixe": {"alvo_id": "fronde_seca_01_seg1", "face": "baixo", "offset_m": [-0.02, -0.90, 0.03], "modo": "encostar"}},
+
+    {"id": "fronde_seca_02_raiz", "parent_id": "", "tipo_primitiva": "cylinder", "funcao": "estrutural", "posicao_m": [0.06, 8.10, -0.18], "rotacao_deg": [-80, 205, 0], "dimensoes_m": [0.045, 0.56, 0.045], "pivo_local": [0, 0.28, 0], "material_id": "tex_palm_rachis_dry", "articulacao": {"tipo": "rotacao_dobradica", "eixo": "x", "min": -12, "max": 12,

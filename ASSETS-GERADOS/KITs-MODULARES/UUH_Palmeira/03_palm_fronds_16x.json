@@ -1,0 +1,18 @@
+{
+  "$nota": "EXEMPLO canonico do schema GOBLIN-SCENE-3D (portado do ModeloJson/PecaModelo do GOBLIN-SCENE-STUDIO). Coordenadas: METROS, origem no centro do modelo no piso (y=0), Y para cima, traseira em -Z (frente em +Z). posicao_m = CENTRO da peca. dimensoes_m = [largura_x, altura_y, profundidade_z] (cilindro/cone: [diametro, altura, diametro]; torus: [diam_externo, diam_tubo, diam_externo]). pivo_local [0,0,0] = centro.",
+  "modelo_id": "uuh_palm_organic_01_fronds_16x",
+  "titulo": "Palmeira Organica Tropical - 03 Copa com 16 Frondes Curvas em 3 Camadas (6 Segmentos em V)",
+  "categoria": "vegetacao",
+  "estilo_referencia": "palmeira tropical brasileira organica, 2D Cartoon Noir, 16 frondes distribuidas em espiral aurea (137,5 graus) com curvatura parabolica sob gravidade",
+  "dimensoes_totais_m": {"largura_x": 6.40, "altura_y": 3.80, "profundidade_z": 6.40},
+  "escala_referencia": "1 unidade = 1 metro; origem das 16 frondes no topo de palm_crownshaft em [-0.10, 8.95, -0.08]; cada fronde e composta por 6 segmentos curvos (0..5) em secao V invertido (125-140 graus)",
+  "materiais": [
+    {"id": "tex_palm_frond_young", "nome": "Folha jovem (camada superior)", "descricao_textura": "verde tropical fresco e vibrante (#4a752e) com nervura central mais clara (#7fa34d), alpha cutout de foliolos paralelos", "cor_base_hex": "#4a752e", "roughness": 0.45, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "wood", "weathering": 0.15, "grainScale": 1.8},
+    {"id": "tex_palm_frond_mature", "nome": "Folha madura (camada media)", "descricao_textura": "verde-escuro tropical (#2f4b26) com nervura (#738547), alpha cutout (scissor=0.45) e leve transparencia backlight", "cor_base_hex": "#2f4b26", "roughness": 0.48, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "wood", "weathering": 0.25, "grainScale": 1.6},
+    {"id": "tex_palm_frond_old", "nome": "Folha velha (camada inferior)", "descricao_textura": "verde-oliva amarelado (#747338) transicionando para pontas marrons rasgadas, alpha cutout", "cor_base_hex": "#747338", "roughness": 0.62, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "wood", "weathering": 0.50, "grainScale": 1.5},
+    {"id": "tex_palm_rachis", "nome": "Talo central / raquis", "descricao_textura": "talo verde-oliva/amarelado fibroso afinando de 0,07x0,05m na base ate 0,01x0,01m na ponta", "cor_base_hex": "#5f6e34", "roughness": 0.68, "metalness": 0.0, "emissive_hex": "#000000", "emissive_strength": 0.0, "padrao_procedural": "wood", "weathering": 0.30, "grainScale": 1.4}
+  ],
+  "decals": [],
+  "pecas": [
+    {"id": "fronde_sup_01_raiz", "parent_id": "", "tipo_primitiva": "cylinder", "funcao": "estrutural", "posicao_m": [-0.10, 9.25, 0.25], "rotacao_deg": [65, 0.0, 0], "dimensoes_m": [0.05, 0.72, 0.05], "pivo_local": [0, -0.36, 0], "material_id": "tex_palm_rachis", "articulacao": {"tipo": "rotacao_dobradica", "eixo": "x", "min": -8, "max": 8, "label": "Vento Fronde Sup 01"}},
+    {"id": "fronde_sup_01_seg0_5", "parent_id": "fronde_sup_01_raiz", "tipo_primitiva": "plane", "funcao": "ornamento", "posicao_m": [-0.10, 9.65, 0.92], "rotacao_deg": [25, 0.0, 0], "dimensoes_m": [0.81, 0.02, 2.20], "pivo_local": [0, 0, -1.10], "material_id": "tex_palm_frond_young", "articulacao": {"tipo": "fixa", "eixo": "x", "min": 0, "max": 0, "label": "cadeia 6 segs curva (0,65x, pitch +65 a -20, V 15-52 graus)"}, "encaixe": {"alvo_id": "fronde_sup_01_raiz", "face": "frente", "offset_m":

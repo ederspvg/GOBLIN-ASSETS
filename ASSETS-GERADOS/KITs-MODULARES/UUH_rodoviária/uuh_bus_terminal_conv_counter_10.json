@@ -1,0 +1,114 @@
+{
+  "$nota": "Schema GOBLIN-SCENE-3D. Coordenadas: METROS, origem no centro do piso (y=0), Y para cima, frente em +Z (lado do cliente na loja), traseira em -Z (lado do caixa/operador). posicao_m = CENTRO da peca. dimensoes_m = [largura_x, altura_y, profundidade_z] (cilindro/cone: [diametro, altura, diametro]; torus: [diam_externo, diam_tubo, diam_externo]). pivo_local [0,0,0] = centro. Balcao de caixa duplo para as lojas de conveniencia (7.0x6.5m) da rodoviaria vintage brasileira, inspirado nas referencias (2 postos de checkout em L/curvo com prateleiras frontais de impulso, tampos em dois niveis, bases em metal preto e madeira escura, faixa emissiva quente sutil sob o tampo e slots para terminais PDV/monitores).",
+  "modelo_id": "uuh_bus_terminal_conv_counter_10",
+  "titulo": "Rodoviaria Vintage Brasileira - 10 Balcao Duplo de Loja de Conveniencia (Checkout)",
+  "categoria": "mobiliario_interno",
+  "estilo_referencia": "balcao duplo de conveniencia em L/curvo com nichos de impulso e PDV, 2D Cartoon Noir (The Wolf Among Us)",
+  "dimensoes_totais_m": {"largura_x": 3.40, "altura_y": 1.38, "profundidade_z": 1.35},
+  "escala_referencia": "1 unidade = 1 metro; cabe com folga dentro das lojas de 7.0x6.5m; base em Y=0.00m, tampo principal em Y=0.86m, tampo elevado/curvo em Y=1.05m, topo de terminais PDV em Y=1.38m",
+  "materiais": [
+    {
+      "id": "mat_madeira_balcao_conv",
+      "arquivo_textura": "madeira_fachada_comercio_urbano_ref01.png",
+      "nome": "Madeira Escura de Comércio / Fachada Histórica",
+      "descricao_textura": "Ripado/painel de madeira escura envelhecida com veios em nanquim para o corpo frontal, lateral curva e nichos de impulso.",
+      "roughness": 0.80,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_metal_preto_estrutura",
+      "arquivo_textura": "metal_preto_painel_industrial_urbano_ref01.png",
+      "nome": "Metal Preto Rebitado (Painel Industrial com Grade)",
+      "descricao_textura": "Aco preto-grafite fosco com rebites para rodape, molduras dos nichos de impulso, bases de PDV e bordas.",
+      "roughness": 0.50,
+      "metalness": 0.76,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_tampo_calcario",
+      "arquivo_textura": "pedra_calcario_base_predio_ref01.png",
+      "nome": "Alvenaria de Pedra Calcária Neoclássica (Base de Prédios)",
+      "descricao_textura": "Superficie calcario-acinzentada dessaturada para tampos de trabalho e embalagens.",
+      "roughness": 0.84,
+      "metalness": 0.0,
+      "emissive_hex": "#000000",
+      "emissive_strength": 0.0
+    },
+    {
+      "id": "mat_vidro_pdv",
+      "arquivo_textura": "vidro_janelas_predio_historico_ref01.png",
+      "nome": "Janelas de Prédio Histórico (Esquadria Bronze/Preto)",
+      "descricao_textura": "Tela/visor dos terminais PDV e displays de cliente com emissao ambar suave.",
+      "roughness": 0.16,
+      "metalness": 0.25,
+      "emissive_hex": "#ffd166",
+      "emissive_strength": 1.1
+    },
+    {
+      "id": "mat_fita_led_quente",
+      "arquivo_textura": "pintura_reboco_predio_urbano_ref01.png",
+      "nome": "Pintura / Reboco Descascado (Creme / Calcário Envelhecido)",
+      "descricao_textura": "Faixa emissiva quente sob a borda do tampo (estilo vitrine/tabacaria vintage).",
+      "roughness": 0.45,
+      "metalness": 0.0,
+      "emissive_hex": "#f2b866",
+      "emissive_strength": 1.35
+    }
+  ],
+  "decals": [
+    {
+      "id": "decal_caixa_01_placa",
+      "alvo_peca_id": "totem_impulso_esq",
+      "tipo": "sinalizacao",
+      "texto_ou_descricao": "CAIXA 01",
+      "posicao_local": [0.0, 0.34, 0.18],
+      "rotacao_deg": [0, 0, 0],
+      "escala": [0.42, 0.14, 0.04]
+    },
+    {
+      "id": "decal_caixa_02_placa",
+      "alvo_peca_id": "totem_impulso_centro",
+      "tipo": "sinalizacao",
+      "texto_ou_descricao": "CAIXA 02",
+      "posicao_local": [0.0, 0.34, 0.18],
+      "rotacao_deg": [0, 0, 0],
+      "escala": [0.42, 0.14, 0.04]
+    }
+  ],
+  "pecas": [
+    {"id": "rodape_base_balcao_conv", "parent_id": "", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [0.0, 0.05, 0.0], "rotacao_deg": [0, 0, 0], "dimensoes_m": [3.32, 0.10, 1.24], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_estrutura", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "corpo_principal_reto", "parent_id": "rodape_base_balcao_conv", "tipo_primitiva": "box", "funcao": "estrutural", "posicao_m": [-0.32, 0.48, -0.05], "rotacao_deg": [0, 0, 0], "dimensoes_m": [2.76, 0.76, 0.92], "pivo_local": [0, 0, 0], "material_id": "mat_madeira_balcao_conv", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "retorno_curvo_dir_base", "parent_id": "rodape_base_balcao_conv", "tipo_primitiva": "cylinder", "funcao": "estrutural", "posicao_m": [1.14, 0.48, 0.08], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.18, 0.76, 1.18], "pivo_local": [0, 0, 0], "material_id": "mat_madeira_balcao_conv", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "retorno curvo direito"}},
+    {"id": "tampo_corrido_principal", "parent_id": "corpo_principal_reto", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [-0.32, 0.88, -0.02], "rotacao_deg": [0, 0, 0], "dimensoes_m": [2.80, 0.05, 1.04], "pivo_local": [0, 0, 0], "material_id": "mat_tampo_calcario", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+    {"id": "tampo_retorno_curvo", "parent_id": "retorno_curvo_dir_base", "tipo_primitiva": "cylinder", "funcao": "ornamento", "posicao_m": [1.14, 0.88, 0.08], "rotacao_deg": [0, 0, 0], "dimensoes_m": [1.24, 0.05, 1.24], "pivo_local": [0, 0, 0], "material_id": "mat_tampo_calcario", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "fixa"}},
+
+    {"id": "faixa_led_frontal", "parent_id": "tampo_corrido_principal", "tipo_primitiva": "box", "funcao": "iluminacao", "posicao_m": [-0.32, 0.82, 0.51], "rotacao_deg": [0, 0, 0], "dimensoes_m": [2.76, 0.035, 0.03], "pivo_local": [0, 0, 0], "material_id": "mat_fita_led_quente", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "iluminacao quente sob tampo"}},
+    {"id": "faixa_led_curva", "parent_id": "tampo_retorno_curvo", "tipo_primitiva": "torus", "funcao": "iluminacao", "posicao_m": [1.14, 0.82, 0.08], "rotacao_deg": [90, 0, 0], "dimensoes_m": [1.22, 0.035, 1.22], "pivo_local": [0, 0, 0], "material_id": "mat_fita_led_quente", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "iluminacao quente curva"}},
+
+    {"id": "totem_impulso_esq", "parent_id": "tampo_corrido_principal", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [-1.12, 0.66, 0.44], "rotacao_deg": [0, 0, 0], "dimensoes_m": [0.58, 1.12, 0.34], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_estrutura", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "prateleira impulso 01"}},
+    {"id": "totem_impulso_centro", "parent_id": "tampo_corrido_principal", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.22, 0.66, 0.44], "rotacao_deg": [0, 0, 0], "dimensoes_m": [0.58, 1.12, 0.34], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_estrutura", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "prateleira impulso 02"}},
+
+    {"id": "modulo_elevado_pdv_01", "parent_id": "tampo_corrido_principal", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [-0.62, 1.00, -0.16], "rotacao_deg": [0, 0, 0], "dimensoes_m": [0.76, 0.22, 0.54], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_estrutura", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "base PDV 01"}},
+    {"id": "modulo_elevado_pdv_02", "parent_id": "tampo_corrido_principal", "tipo_primitiva": "box", "funcao": "ornamento", "posicao_m": [0.72, 1.00, -0.16], "rotacao_deg": [0, 0, 0], "dimensoes_m": [0.76, 0.22, 0.54], "pivo_local": [0, 0, 0], "material_id": "mat_metal_preto_estrutura", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "base PDV 02"}},
+
+    {"id": "pdv_01_monitor", "parent_id": "modulo_elevado_pdv_01", "tipo_primitiva": "box", "funcao": "iluminacao", "posicao_m": [-0.62, 1.24, -0.14], "rotacao_deg": [-12, 0, 0], "dimensoes_m": [0.42, 0.28, 0.08], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_pdv", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "monitor caixa 01"}},
+    {"id": "pdv_02_monitor", "parent_id": "modulo_elevado_pdv_02", "tipo_primitiva": "box", "funcao": "iluminacao", "posicao_m": [0.72, 1.24, -0.14], "rotacao_deg": [-12, 0, 0], "dimensoes_m": [0.42, 0.28, 0.08], "pivo_local": [0, 0, 0], "material_id": "mat_vidro_pdv", "articulacao": {"tipo": "fixa", "eixo": "y", "min": 0, "max": 0, "label": "monitor caixa 02"}}
+  ],
+  "fluxo_e_level_design": {
+    "entradas_saidas": [
+      "2 postos de checkout integrados com retorno curvo para embalagem e filas compactas",
+      "nichos frontais de impulso prontos para props de doces/bebidas em camadas posteriores"
+    ],
+    "alinhamento_vertical": "base em Y=0.00m, tampo principal em Y=0.88m, faixa emissiva em Y=0.82m, monitores PDV ate Y=1.38m",
+    "colisao_sugerida": "box"
+  },
+  "instrucoes_agentes": {
+    "blender_python": "builder generico tools/goblin_scene_3d/build_glb.py le este JSON direto; manter nichos de impulso desobstruidos para instanciacao de props",
+    "godot_4": "importar o GLB como StaticBody3D; modular emissao de mat_fita_led_quente e mat_vidro_pdv no ciclo noturno",
+    "ia_pura_prompt": "balcao duplo de loja de conveniencia (3.40x1.38x1.35 m) em madeira escura, metal preto rebitado e tampo calcario com retorno curvo, 2 monitores PDV, prateleiras frontais de impulso e faixa de luz quente"
+  }
+}
+```[cite: 18, 26, 27, 28, 29, 30]
