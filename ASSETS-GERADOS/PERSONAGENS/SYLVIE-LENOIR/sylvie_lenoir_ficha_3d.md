@@ -9,16 +9,16 @@
 | Campo | Valor |
 | :--- | :--- |
 | **Nome do Personagem / Projeto** | SYLVIE-LENOIR |
-| **Código do Projeto** | `proj_1798137964836` |
+| **Código do Projeto** | `proj_1798330658314` |
 | **Gênero do Modelo** | **Mulher** (`female`) · MPFB2 `Gender = 0.00` |
-| **Altura Total** | 1.80 m (180 cm) |
+| **Altura Total** | 1.72 m (172 cm) |
 | **Família Anatômica** | Noir Graphic (The Wolf Among Us / Alan Wake / Arcane) (`noir_graphic`) |
 | **Estilo de Arte** | `realistic` |
 | **Pipeline Alvo** | Blender 5.3 + MPFB2 (`hm09`) + godot_4_8 (`gl_compatibility`) |
 | **Malha Base 3D** | MakeHuman / MPFB2 Base Oficial (CC0 · 19.158 vértices · 53 ossos) — https://github.com/makehumancommunity/makehuman |
-| **Cor da Pele** | `#6C3419` |
+| **Cor da Pele** | `#080808` |
 | **Roupa Base (Somente Preview)** | Sem Roupa Base (Pele Pura) (`none`) · Cor `#222222` — _sem malha externa_ |
-| **Exportado em (UTC)** | `2026-12-24T22:54:45.521Z` |
+| **Exportado em (UTC)** | `2026-12-27T00:22:08.993Z` |
 
 ## 2. Olhos — Packs MPFB2 Reais & Heterocromia Calibrada por Disco
 
@@ -28,8 +28,8 @@
 
 | Olho | Malha | Pack MPFB2 | Textura / `.mhmat` | Cor Alvo (Hex) | Disco Íris (%) | Diâmetro em 1024² |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Olho Esquerdo** | `eye_l` | `system_eye_materials01` | `grey_steel_eye.png` / `grey_steel_eye.mhmat` | `#03FC13` | `52%` | `245 px` |
-| **Olho Direito** | `eye_r` | `system_eye_materials01` | `grey_steel_eye.png` / `grey_steel_eye.mhmat` | `#03FC13` | `52%` | `245 px` |
+| **Olho Esquerdo** | `eye_l` | `system_eye_materials01` | `grey_steel_eye.png` / `grey_steel_eye.mhmat` | `#4A3728` | `52%` | `245 px` |
+| **Olho Direito** | `eye_r` | `system_eye_materials01` | `grey_steel_eye.png` / `grey_steel_eye.mhmat` | `#4A3728` | `52%` | `245 px` |
 
 ### 2.1 Formato dos Olhos (Targets Oficiais MakeHuman CC0 — `eyes/*.target`)
 
@@ -66,7 +66,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | :--- | :--- |
 | Blusa / Camisa | Asymmetric Tunic and Sash | `409` | `hm08` | **Encaixe OK ✓** | regular | DredNicolson | CC-BY | `4256` | `#7BB290` | `[0.603, 0.873, 0.706]` |
 | Sobrancelhas | Stylized Eyebrows A (espessa / reta toon — low-poly 3D) | `3459` | `hm08` | **Encaixe OK ✓** | regular | WojackOWL | CC-BY | `400` | `#2C1D11` | `[0.344, 0.227, 0.133]` |
-| Calçado / Botas | Male boots | `2548` | `hm08` | **Encaixe OK ✓** | regular | culturalibre | CC0 | `30768` | `#8B5A2B` | `[2.298, 2.126, 2.336]` |
+| Calçado / Botas | Male boots | `2548` | `hm08` | **Encaixe OK ✓** | regular | culturalibre | CC0 | `30768` | `#2D4A3E` | `[0.744, 1.748, 3.368]` |
 | Calça / Saia | Riding Breeches | `1565` | `hm08` | **Encaixe OK ✓** | regular | punkduck | CC-BY | `3994` | `#FF6600` | `[4, 2.423, 0]` |
 | Acessório | CL spiral bracelets | `3022` | `hm08` | **Encaixe OK ✓** | ⚠ malha suspeita — testar no preview | culturalibre | CC-BY | `4096` | `#C0C0C0` | `[2.637, 2.896, 4]` |
 | Cabelo / Penteado | Hairstyle Curly (alpha 7 adaptation) | `480` | `hm08` | **Encaixe OK ✓** | ⚠ malha suspeita — testar no preview | punkduck | CC-BY | `11304` | `#E0E0E0` | `[4, 4, 4]` |
@@ -75,7 +75,7 @@
 
 #### Blusa / Camisa — Asymmetric Tunic and Sash (`NID: 409`)
 - **Status do Target / Encaixe no Preview 3D:** **Encaixe OK ✓**
-  - **Métricas Pós-Fit (metros):** BBox `0.41×0.70×0.31 m` · aresta med `2.14 cm` · máx `5.79 cm` · `>2×med: 3.71%` · penetração corpo `0%` · tris degenerados `0%`
+  - **Métricas Pós-Fit (metros):** BBox `0.38×0.66×0.30 m` · aresta med `2.01 cm` · máx `6.06 cm` · `>2×med: 3.16%` · penetração corpo `0%` · tris degenerados `0%`
 - **Basemesh (selo informativo `.mhclo`):** `hm08`
 - **Autor:** DredNicolson · **Licença:** CC-BY · **z_depth:** `52`
 - **Qualidade da Malha-Fonte (`.obj`):** **regular**
@@ -98,7 +98,7 @@
 
 #### Sobrancelhas — Stylized Eyebrows A (espessa / reta toon — low-poly 3D) (`NID: 3459`)
 - **Status do Target / Encaixe no Preview 3D:** **Encaixe OK ✓**
-  - **Métricas Pós-Fit (metros):** BBox `0.12×0.02×0.03 m` · aresta med `0.34 cm` · máx `0.59 cm` · `>2×med: 0%` · penetração corpo `0%` · tris degenerados `0%`
+  - **Métricas Pós-Fit (metros):** BBox `0.11×0.02×0.03 m` · aresta med `0.33 cm` · máx `0.57 cm` · `>2×med: 0%` · penetração corpo `0%` · tris degenerados `0%`
 - **Basemesh (selo informativo `.mhclo`):** `hm08`
 - **Autor:** WojackOWL · **Licença:** CC-BY · **z_depth:** `50`
 - **Qualidade da Malha-Fonte (`.obj`):** **regular**
@@ -120,17 +120,17 @@
 
 #### Calçado / Botas — Male boots (`NID: 2548`)
 - **Status do Target / Encaixe no Preview 3D:** **Encaixe OK ✓**
-  - **Métricas Pós-Fit (metros):** BBox `0.52×0.41×0.29 m` · aresta med `0.81 cm` · máx `4.27 cm` · `>2×med: 6.68%` · penetração corpo `0%` · tris degenerados `0%`
+  - **Métricas Pós-Fit (metros):** BBox `0.48×0.39×0.26 m` · aresta med `0.74 cm` · máx `4.06 cm` · `>2×med: 7.31%` · penetração corpo `0%` · tris degenerados `0%`
 - **Basemesh (selo informativo `.mhclo`):** `hm08`
 - **Autor:** culturalibre · **Licença:** CC0 · **z_depth:** `70`
 - **Qualidade da Malha-Fonte (`.obj`):** **regular**
 - **Estatísticas da Malha-Fonte (`.obj`):** `15308` vértices · `15384` faces · `30768` triângulos
   - **BBox (X/Y/Z em unidades `.obj`):** X:[-2.61, 2.61] (Δ5.22) · Y:[-8.29, -4.25] (Δ4.03) · Z:[-0.81, 2.37] (Δ3.18)
   - **Comprimento de Arestas (`.obj`):** mediana `0.069` · máxima `0.3733` (`5.41×` mediana) · **`9.91%` de arestas acima de 2× a mediana**
-- **Cor Alvo Escolhida:** `#8B5A2B` (Tint Multiplicativo)
+- **Cor Alvo Escolhida:** `#2D4A3E` (Tint Multiplicativo)
 - **Material / Textura IA:** `leather` · Rugosidade `0.65` · Metálico `0.05` · PNG gerado: `textures/mh_assets/asset_2548_albedo.png`
 - **Média do Difuso Original:** `#3C2A12` · RGB `[0.237, 0.166, 0.072]` (fonte: `png_pixels`)
-- **Multiplicador RGB (Tint):** `[2.298, 2.126, 2.336]` → Godot: `Color(2.298, 2.126, 2.336, 1.0)`
+- **Multiplicador RGB (Tint):** `[0.744, 1.748, 3.368]` → Godot: `Color(0.744, 1.748, 3.368, 1.0)`
 - **Página NID:** https://www.makehumancommunity.org/node/2548
 - **Arquivo `.mhclo`:** http://files.makehumancommunity.org/sites/default/files/clothes/4881/408543495/male_boots.mhclo
   - **SHA-256 (`.mhclo`):** `a22e7c3725a69ef5fc1267cad8622082e445b7d194d4cd0b253be6bc809d925f`
@@ -143,7 +143,7 @@
 
 #### Calça / Saia — Riding Breeches (`NID: 1565`)
 - **Status do Target / Encaixe no Preview 3D:** **Encaixe OK ✓**
-  - **Métricas Pós-Fit (metros):** BBox `0.47×0.98×0.25 m` · aresta med `2.30 cm` · máx `6.21 cm` · `>2×med: 4.66%` · penetração corpo `0%` · tris degenerados `0%`
+  - **Métricas Pós-Fit (metros):** BBox `0.44×0.95×0.23 m` · aresta med `2.12 cm` · máx `6.19 cm` · `>2×med: 6.31%` · penetração corpo `0%` · tris degenerados `0%`
 - **Basemesh (selo informativo `.mhclo`):** `hm08`
 - **Autor:** punkduck · **Licença:** CC-BY · **z_depth:** `40`
 - **Qualidade da Malha-Fonte (`.obj`):** **regular**
@@ -166,7 +166,7 @@
 
 #### Acessório — CL spiral bracelets (`NID: 3022`)
 - **Status do Target / Encaixe no Preview 3D:** **Encaixe OK ✓**
-  - **Métricas Pós-Fit (metros):** BBox `0.98×0.11×0.09 m` · aresta med `0.67 cm` · máx `0.99 cm` · `>2×med: 0%` · penetração corpo `0%` · tris degenerados `0.05%`
+  - **Métricas Pós-Fit (metros):** BBox `0.89×0.10×0.09 m` · aresta med `0.58 cm` · máx `0.89 cm` · `>2×med: 0%` · penetração corpo `0%` · tris degenerados `0.12%`
 - **Basemesh (selo informativo `.mhclo`):** `hm08`
 - **Autor:** culturalibre · **Licença:** CC-BY · **z_depth:** `50`
 - **Qualidade da Malha-Fonte (`.obj`):** **⚠ malha suspeita — testar no preview** — 27.8% das arestas > 2× a mediana (malha irregular)
@@ -214,34 +214,34 @@ _Nenhum acessório extra cadastrado neste projeto._
 | Parâmetro | Chave no Estúdio | Valor Estúdio | Tipo MPFB2 | Parâmetro / Target Real no MPFB2 | Valor MPFB2 Sugerido | Observação |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Gênero Anatômico | `gender` | `female` | Macro Slider | `macrodetails/Gender (0=female, 1=male)` | `0.00` | Slider macro principal do MPFB2 (hm09) |
-| Altura Total (m) | `height_m` | `1.8` | Macro Slider | `macrodetails-height/Height` | `0.614 (180 cm)` | Mapeamento linear 1.45m..2.02m -> 0.0..1.0 no MPFB2 |
-| Musculatura / Definição | `muscle_definition` | `0.48` | Macro Slider | `macrodetails-universal/Muscle` | `0.480` | Correspondência direta 1:1 com slider Muscle do MPFB2 |
-| Peso / Gordura Corporal | `body_fat` | `0.16` | Macro Slider | `macrodetails-universal/Weight` | `0.320` | 0.50 = peso neutro MPFB2; ajustado com base em body_fat |
-| Peito / Busto | `bust_volume` | `0.65` | Macro Slider | `breast/BreastSize (somente feminino)` | `0.650` | Aplicado quando gender=female; mantido em 0.0 para male |
-| Comprimento das Pernas | `leg_length` | `1.06` | Macro Slider | `macrodetails-proportions/BodyProportions + legs/legs-scale-vert` | `0.566 (delta 0.21)` | Controla proporção torso/pernas no MPFB2 |
-| Largura dos Ombros | `shoulder_width` | `0.92` | Target (.target) | `shoulders/shoulders-dist-decr|incr` | `-0.286` | Negativo aplica decr, positivo aplica incr |
-| Volume do Tórax | `chest_volume` | `0.7` | Target (.target) | `torso/torso-scale-horiz + torso/torso-scale-depth` | `-1.000` | Expande/contrai caixa torácica |
+| Altura Total (m) | `height_m` | `1.72` | Macro Slider | `macrodetails-height/Height` | `0.474 (172 cm)` | Mapeamento linear 1.45m..2.02m -> 0.0..1.0 no MPFB2 |
+| Musculatura / Definição | `muscle_definition` | `0.35` | Macro Slider | `macrodetails-universal/Muscle` | `0.350` | Correspondência direta 1:1 com slider Muscle do MPFB2 |
+| Peso / Gordura Corporal | `body_fat` | `0.15` | Macro Slider | `macrodetails-universal/Weight` | `0.313` | 0.50 = peso neutro MPFB2; ajustado com base em body_fat |
+| Peito / Busto | `bust_volume` | `0.55` | Macro Slider | `breast/BreastSize (somente feminino)` | `0.550` | Aplicado quando gender=female; mantido em 0.0 para male |
+| Comprimento das Pernas | `leg_length` | `1.05` | Macro Slider | `macrodetails-proportions/BodyProportions + legs/legs-scale-vert` | `0.555 (delta 0.18)` | Controla proporção torso/pernas no MPFB2 |
+| Largura dos Ombros | `shoulder_width` | `0.88` | Target (.target) | `shoulders/shoulders-dist-decr|incr` | `-0.429` | Negativo aplica decr, positivo aplica incr |
+| Volume do Tórax | `chest_volume` | `0.9` | Target (.target) | `torso/torso-scale-horiz + torso/torso-scale-depth` | `-0.333` | Expande/contrai caixa torácica |
 | Largura da Cintura | `waist_width` | `0.72` | Target (.target) | `stomach/stomach-waist-decr|incr` | `-0.800` | Afina ou alarga a linha da cintura |
 | Largura do Quadril | `hip_width` | `0.95` | Target (.target) | `hip/hip-scale-horiz-decr|incr` | `-0.179` | Ajuste horizontal da bacia |
-| Volume dos Glúteos | `glute_volume` | `0.82` | Target (.target) | `buttocks/buttocks-volume-decr|incr` | `-0.514` | Projeção posterior dos glúteos |
-| Comprimento dos Braços | `arm_length` | `1.02` | Target (.target) | `armslegs/upperarm-length + lowerarm-length` | `0.080` | Dividir igualmente entre upperarm e lowerarm |
-| Espessura dos Braços | `arm_thickness` | `0.9` | Target (.target) | `armslegs/upperarm-scale-depth + lowerarm-scale-depth` | `-0.333` | Volume muscular/gordura dos braços |
-| Espessura das Pernas | `leg_thickness` | `0.92` | Target (.target) | `armslegs/upperleg-scale-depth + lowerleg-scale-depth` | `-0.267` | Volume de coxas e panturrilhas |
-| Tamanho das Mãos | `hand_scale` | `0.95` | Target (.target) | `armslegs/l-hand-scale + r-hand-scale` | `-0.200` | Aplicar simetricamente em esquerda e direita |
-| Tamanho dos Pés | `foot_scale` | `0.96` | Target (.target) | `armslegs/l-foot-scale + r-foot-scale` | `-0.160` | Aplicar simetricamente em esquerda e direita |
-| Comprimento do Pescoço | `neck_length` | `1.05` | Target (.target) | `neck/neck-scale-vert-decr|incr` | `0.143` | Altura cervical |
-| Espessura do Pescoço | `neck_thickness` | `0.92` | Target (.target) | `neck/neck-scale-horiz + neck-scale-depth` | `-0.286` | Diâmetro do pescoço |
-| Escala da Cabeça | `head_scale` | `0.99` | Target (.target) | `head/head-scale-decr|incr` | `-0.045` | Escala global do crânio |
-| Largura do Rosto | `face_width` | `0.96` | Target (.target) | `head/head-scale-horiz-decr|incr` | `-0.160` | Largura facial total |
-| Largura do Maxilar | `jaw_width` | `0.84` | Target (.target) | `chin/chin-jaw-width-decr|incr` | `-0.457` | Largura da mandíbula inferior |
+| Volume dos Glúteos | `glute_volume` | `0.9` | Target (.target) | `buttocks/buttocks-volume-decr|incr` | `-0.286` | Projeção posterior dos glúteos |
+| Comprimento dos Braços | `arm_length` | `1` | Target (.target) | `armslegs/upperarm-length + lowerarm-length` | `0.000` | Dividir igualmente entre upperarm e lowerarm |
+| Espessura dos Braços | `arm_thickness` | `0.8` | Target (.target) | `armslegs/upperarm-scale-depth + lowerarm-scale-depth` | `-0.667` | Volume muscular/gordura dos braços |
+| Espessura das Pernas | `leg_thickness` | `0.85` | Target (.target) | `armslegs/upperleg-scale-depth + lowerleg-scale-depth` | `-0.500` | Volume de coxas e panturrilhas |
+| Tamanho das Mãos | `hand_scale` | `0.9` | Target (.target) | `armslegs/l-hand-scale + r-hand-scale` | `-0.400` | Aplicar simetricamente em esquerda e direita |
+| Tamanho dos Pés | `foot_scale` | `0.9` | Target (.target) | `armslegs/l-foot-scale + r-foot-scale` | `-0.400` | Aplicar simetricamente em esquerda e direita |
+| Comprimento do Pescoço | `neck_length` | `1` | Target (.target) | `neck/neck-scale-vert-decr|incr` | `0.000` | Altura cervical |
+| Espessura do Pescoço | `neck_thickness` | `0.85` | Target (.target) | `neck/neck-scale-horiz + neck-scale-depth` | `-0.536` | Diâmetro do pescoço |
+| Escala da Cabeça | `head_scale` | `1.05` | Target (.target) | `head/head-scale-decr|incr` | `0.119` | Escala global do crânio |
+| Largura do Rosto | `face_width` | `0.95` | Target (.target) | `head/head-scale-horiz-decr|incr` | `-0.200` | Largura facial total |
+| Largura do Maxilar | `jaw_width` | `0.78` | Target (.target) | `chin/chin-jaw-width-decr|incr` | `-0.629` | Largura da mandíbula inferior |
 | Angulosidade do Maxilar | `jaw_sharpness` | `0.8` | Target (.target) | `head/head-angular-in|out` | `0.600` | 0.5 = neutro; >0.5 rosto mais angular/quadrado |
-| Comprimento do Queixo | `chin_length` | `0.95` | Target (.target) | `chin/chin-height-decr|incr` | `-0.143` | Altura vertical do queixo |
-| Maçã do Rosto | `cheekbone_prominence` | `0.85` | Target (.target) | `cheek/l-cheek-bones-decr|incr + r-cheek-bones` | `0.720` | Proeminência zigomática |
-| Bochecha Funda (Noir) | `cheek_hollow` | `0.6` | Target (.target) | `cheek/l-cheek-inner-decr + r-cheek-inner-decr` | `-0.600` | Escava a região sub-zigomática |
+| Comprimento do Queixo | `chin_length` | `1` | Target (.target) | `chin/chin-height-decr|incr` | `0.000` | Altura vertical do queixo |
+| Maçã do Rosto | `cheekbone_prominence` | `0.9` | Target (.target) | `cheek/l-cheek-bones-decr|incr + r-cheek-bones` | `0.810` | Proeminência zigomática |
+| Bochecha Funda (Noir) | `cheek_hollow` | `0.2` | Target (.target) | `cheek/l-cheek-inner-decr + r-cheek-inner-decr` | `-0.200` | Escava a região sub-zigomática |
 | Arcada Superciliar | `brow_ridge` | `0.5` | Target (.target) | `forehead/forehead-trans-forward` | `0.150` | Projeção da testa/arcada |
-| Tamanho dos Olhos | `eye_size` | `1.05` | Target (.target) | `eyes/l-eye-scale + r-eye-scale` | `0.091` | Escala da órbita e globo ocular |
+| Tamanho dos Olhos | `eye_size` | `1.1` | Target (.target) | `eyes/l-eye-scale + r-eye-scale` | `0.182` | Escala da órbita e globo ocular |
 | Espaçamento dos Olhos | `eye_spacing` | `1` | Target (.target) | `eyes/l-eye-trans-in|out + r-eye-trans-in|out` | `0.000` | Distância interpupilar |
-| Inclinação dos Olhos | `eye_tilt` | `0.1` | Target (.target) | `eyes/l-eye-corner1-up|down + r-eye-corner1-up|down` | `0.100` | Inclinação geral dos olhos |
+| Inclinação dos Olhos | `eye_tilt` | `0` | Target (.target) | `eyes/l-eye-corner1-up|down + r-eye-corner1-up|down` | `0.000` | Inclinação geral dos olhos |
 | Abertura dos Olhos (MakeHuman) | `eye_opening` | `0` | Target (.target) | `eyes/l-eye-height1-decr|incr + r-eye-height1-decr|incr` | `0.000` | Negativo = olhos cerrados/estreitos; positivo = olhos abertos/arredondados |
 | Arco Pálpebra Superior | `eye_upper_lid` | `0` | Target (.target) | `eyes/l-eye-height2-decr|incr + r-eye-height2-decr|incr` | `0.000` | Curvatura superior da pálpebra |
 | Curva Pálpebra Inferior | `eye_lower_lid` | `0` | Target (.target) | `eyes/l-eye-height3-decr|incr + r-eye-height3-decr|incr` | `0.000` | Linha da pálpebra inferior |
@@ -253,30 +253,30 @@ _Nenhum acessório extra cadastrado neste projeto._
 | Profundidade / Encovamento | `eye_depth` | `0` | Target (.target) | `eyes/l-eye-push1-in|out + r-eye-push1-in|out` | `0.000` | Negativo = olhos fundos/encovados; positivo = saltados |
 | Bolsas / Olheiras | `eye_bags` | `0` | Target (.target) | `eyes/l-eye-bag-incr + eye-bag-out (L/R)` | `0.000` | Marcação sub-ocular e olheiras noir |
 | Altura Vertical dos Olhos | `eye_vertical_pos` | `0` | Target (.target) | `eyes/l-eye-trans-down|up + r-eye-trans-down|up` | `0.000` | Deslocamento vertical da órbita ocular |
-| Comprimento do Nariz | `nose_length` | `0.98` | Target (.target) | `nose/nose-scale-vert-decr|incr` | `-0.057` | Altura vertical do nariz |
-| Largura do Nariz | `nose_width` | `1.08` | Target (.target) | `nose/nose-scale-horiz-decr|incr` | `0.167` | Largura das narinas |
-| Ponte Nasal | `nose_bridge` | `0.95` | Target (.target) | `nose/nose-hump-decr|incr` | `0.900` | Curvatura/projeção do dorso nasal |
-| Largura da Boca | `mouth_width` | `1.04` | Target (.target) | `mouth/mouth-scale-horiz-decr|incr` | `0.114` | Comprimento horizontal dos lábios |
-| Volume dos Lábios | `lip_fullness` | `1.25` | Target (.target) | `mouth/mouth-upperlip-volume + mouth-lowerlip-volume` | `0.556` | Espessura dos lábios superior e inferior |
-| Tamanho das Orelhas | `ear_size` | `0.98` | Target (.target) | `ears/l-ear-scale + r-ear-scale` | `-0.057` | Escala simétrica das orelhas |
+| Comprimento do Nariz | `nose_length` | `0.95` | Target (.target) | `nose/nose-scale-vert-decr|incr` | `-0.143` | Altura vertical do nariz |
+| Largura do Nariz | `nose_width` | `0.85` | Target (.target) | `nose/nose-scale-horiz-decr|incr` | `-0.429` | Largura das narinas |
+| Ponte Nasal | `nose_bridge` | `1` | Target (.target) | `nose/nose-hump-decr|incr` | `1.000` | Curvatura/projeção do dorso nasal |
+| Largura da Boca | `mouth_width` | `0.9` | Target (.target) | `mouth/mouth-scale-horiz-decr|incr` | `-0.333` | Comprimento horizontal dos lábios |
+| Volume dos Lábios | `lip_fullness` | `1` | Target (.target) | `mouth/mouth-upperlip-volume + mouth-lowerlip-volume` | `0.000` | Espessura dos lábios superior e inferior |
+| Tamanho das Orelhas | `ear_size` | `1` | Target (.target) | `ears/l-ear-scale + r-ear-scale` | `0.000` | Escala simétrica das orelhas |
 | Orelha Pontuda | `ear_pointiness` | `0` | Target (.target) | `ears/l-ear-shape-pointed + r-ear-shape-pointed` | `0.000` | Deformação élfica/pontuda no topo da hélice |
 
 ### 7.2 Chaves Apenas Decorativas no Preview (Sem Correspondente Direto no MPFB2)
 
 | Parâmetro | Chave no Estúdio | Valor | Status no Pipeline | Como Tratar no Blender/Godot |
 | :--- | :--- | :--- | :--- | :--- |
-| Postura / Curvatura | `posture_slouch` | `0.2` | **Decorativo (sem target MPFB2)** | Decorativo no preview; no Blender/Godot replicar via pose de Spine/Chest no Rig |
-| Nanquim / Cavidades Noir | `noir_ink_crevice` | `0.8` | **Decorativo (sem target MPFB2)** | Somente preview/shader (bake de AO ou textura de pele no Blender) |
+| Postura / Curvatura | `posture_slouch` | `0` | **Decorativo (sem target MPFB2)** | Decorativo no preview; no Blender/Godot replicar via pose de Spine/Chest no Rig |
+| Nanquim / Cavidades Noir | `noir_ink_crevice` | `0.5` | **Decorativo (sem target MPFB2)** | Somente preview/shader (bake de AO ou textura de pele no Blender) |
 | Sombreamento de Barba (2D) | `facial_hair` | `0` | **Decorativo (sem target MPFB2)** | Somente preview; não gera malha no MPFB2 |
-| Delineado Noir dos Olhos | `eyeliner_intensity` | `0.7` | **Decorativo (sem target MPFB2)** | Somente preview; replicar na textura difusa facial ou pack de maquiagem |
+| Delineado Noir dos Olhos | `eyeliner_intensity` | `0.2` | **Decorativo (sem target MPFB2)** | Somente preview; replicar na textura difusa facial ou pack de maquiagem |
 | Cicatriz Facial (Garras) | `facial_scar` | `0` | **Decorativo (sem target MPFB2)** | Somente preview; pintar no albedo/normal da cabeça no Blender |
 | Roupa Íntima Base (Preview) | `underwear_style` | `none` | **Decorativo (sem target MPFB2)** | No MPFB2 usar peças reais .mhclo hm09 |
 | Cabelo Procedural do Estúdio | `hair_style` | `bald` | **Decorativo (sem target MPFB2)** | Para replicar no MPFB2, equipar asset .mhclo hm09 de cabelo na aba Roupas |
 
 ## 8. Expressões Faciais, Iluminação & Animações
 
-- **Expressões Faciais:** Piscar `0.00` · Tensão Sobrancelhas `0.35` · Raiva/Testa Franzida `0.10` · Boca Aberta `0.00` · Sorriso Irônico `0.00` · Sorriso `0.35` · Surpresa `0.00`
-- **Iluminação da Cena (Preview):** Azimute `-52°` · Elevação `58°` · Intensidade `1.35` · Cor `#FFB86B` · Ambiente `0.24`
+- **Expressões Faciais:** Piscar `0.00` · Tensão Sobrancelhas `0.35` · Raiva/Testa Franzida `0.00` · Boca Aberta `0.00` · Sorriso Irônico `0.00` · Sorriso `0.10` · Surpresa `0.00`
+- **Iluminação da Cena (Preview):** Azimute `-134°` · Elevação `58°` · Intensidade `1.35` · Cor `#FFB86B` · Ambiente `0.24`
 - **Animação Ativa no Viewport:** `Idle_Breathing`
 - **Clipes Selecionados para Exportação (21):** `Idle_Breathing`, `Walk_Cycle`, `Run_Cycle`, `Sprint_Panic_Flee`, `Crouch_Idle`, `Crouch_Walk`, `Jump_Action`, `Combat_Roll`, `Climb_Ladder`, `Climb_Wall_Ledge`, `Swim_Surface_Freestyle`, `Dive_Underwater_Swim`, `Combat_Ready`, `Melee_Punch_Combo`, `Pistol_Aim_Shoot`, `Rifle_Aim_Shoot`, `Blade_Slash_Combo`, `Drive_Car_Steer`, `Photo_Camera_Shoot`, `Smartphone_Inspect`, `Flashlight_Search`
 
@@ -286,7 +286,7 @@ _Nenhum acessório extra cadastrado neste projeto._
 {
   "schema_version": "2.1",
   "pipeline_target": "Blender 5.3 + MPFB2 + Godot 4.8 (gl_compatibility)",
-  "exported_at": "2026-12-24T22:54:45.521Z",
+  "exported_at": "2026-12-27T00:22:08.993Z",
   "fit_validation_summary": {
     "total_equipped": 6,
     "fit_ok_count": 6,
@@ -306,7 +306,7 @@ _Nenhum acessório extra cadastrado neste projeto._
     "suggested_decimate_ratio": 0.17
   },
   "character": {
-    "project_id": "proj_1798137964836",
+    "project_id": "proj_1798330658314",
     "name": "SYLVIE-LENOIR",
     "gender": "female",
     "gender_label_pt": "Mulher",
@@ -322,7 +322,7 @@ _Nenhum acessório extra cadastrado neste projeto._
     }
   },
   "appearance": {
-    "skin_hex": "#6C3419",
+    "skin_hex": "#080808",
     "underwear_style": "none",
     "underwear_hex": "#222222",
     "eyes": {
@@ -335,14 +335,14 @@ _Nenhum acessório extra cadastrado neste projeto._
         "pack": "system_eye_materials01",
         "texture": "grey_steel_eye.png",
         "mhmat": "grey_steel_eye.mhmat",
-        "hex": "#03FC13"
+        "hex": "#4A3728"
       },
       "right": {
         "mesh": "eye_r",
         "pack": "system_eye_materials01",
         "texture": "grey_steel_eye.png",
         "mhmat": "grey_steel_eye.mhmat",
-        "hex": "#03FC13"
+        "hex": "#4A3728"
       },
       "shape": {
         "preset": "default",
@@ -477,24 +477,24 @@ _Nenhum acessório extra cadastrado neste projeto._
         "reasons": [],
         "fitted_bbox_m": {
           "min": [
-            -0.18,
-            0.825,
-            -0.115
+            -0.165,
+            0.794,
+            -0.118
           ],
           "max": [
-            0.229,
-            1.524,
-            0.196
+            0.216,
+            1.457,
+            0.179
           ],
           "size": [
-            0.409,
-            0.7,
-            0.311
+            0.382,
+            0.663,
+            0.298
           ]
         },
-        "fitted_median_edge_m": 0.0214,
-        "fitted_max_edge_m": 0.0579,
-        "fitted_long_edge_pct": 3.71,
+        "fitted_median_edge_m": 0.0201,
+        "fitted_max_edge_m": 0.0606,
+        "fitted_long_edge_pct": 3.16,
         "penetration_pct": 0,
         "degenerate_tri_pct": 0,
         "out_of_bounds_m": 0
@@ -611,23 +611,23 @@ _Nenhum acessório extra cadastrado neste projeto._
         "reasons": [],
         "fitted_bbox_m": {
           "min": [
-            -0.058,
-            1.685,
-            0.123
+            -0.057,
+            1.606,
+            0.119
           ],
           "max": [
-            0.059,
-            1.704,
-            0.157
+            0.057,
+            1.625,
+            0.152
           ],
           "size": [
-            0.117,
+            0.114,
             0.019,
-            0.034
+            0.033
           ]
         },
-        "fitted_median_edge_m": 0.0034,
-        "fitted_max_edge_m": 0.0059,
+        "fitted_median_edge_m": 0.0033,
+        "fitted_max_edge_m": 0.0057,
         "fitted_long_edge_pct": 0,
         "penetration_pct": 0,
         "degenerate_tri_pct": 0,
@@ -745,24 +745,24 @@ _Nenhum acessório extra cadastrado neste projeto._
         "reasons": [],
         "fitted_bbox_m": {
           "min": [
-            -0.259,
+            -0.242,
             -0.019,
-            -0.054
+            -0.045
           ],
           "max": [
-            0.259,
-            0.388,
-            0.239
+            0.243,
+            0.372,
+            0.212
           ],
           "size": [
-            0.518,
-            0.407,
-            0.293
+            0.485,
+            0.391,
+            0.257
           ]
         },
-        "fitted_median_edge_m": 0.0081,
-        "fitted_max_edge_m": 0.0427,
-        "fitted_long_edge_pct": 6.68,
+        "fitted_median_edge_m": 0.0074,
+        "fitted_max_edge_m": 0.0406,
+        "fitted_long_edge_pct": 7.31,
         "penetration_pct": 0,
         "degenerate_tri_pct": 0,
         "out_of_bounds_m": 0
@@ -797,7 +797,7 @@ _Nenhum acessório extra cadastrado neste projeto._
         "suspicious_badge": null,
         "suspicious_reasons": []
       },
-      "chosen_color_hex": "#8B5A2B",
+      "chosen_color_hex": "#2D4A3E",
       "diffuse_avg_hex": "#3C2A12",
       "diffuse_avg_rgb": [
         0.237,
@@ -806,31 +806,31 @@ _Nenhum acessório extra cadastrado neste projeto._
       ],
       "diffuse_avg_source": "png_pixels",
       "multiplicative_tint_rgb": [
-        2.298,
-        2.126,
-        2.336
+        0.744,
+        1.748,
+        3.368
       ],
       "use_original_texture": false,
       "material_spec": {
         "materialClass": "leather",
-        "summaryPt": "Botas masculinas em couro natural marrom camurça com acabamento fosco e leve textura granular.",
-        "baseColorHex": "#8B5A2B",
-        "secondaryColorHex": "#5C3A21",
-        "accentColorHex": "#3D2314",
+        "summaryPt": "Botas masculinas em couro natural camurça na cor verde escuro, com acabamento PBR fosco e aveludado próprio de suede.",
+        "baseColorHex": "#2D4A3E",
+        "secondaryColorHex": "#1E332B",
+        "accentColorHex": "#3C6353",
         "roughness": 0.65,
         "metalness": 0.05,
         "transmission": 0,
         "ior": 1.5,
         "opacity": 1,
-        "clearcoat": 0.1,
-        "sheen": 0.2,
+        "clearcoat": 0.05,
+        "sheen": 0.45,
         "doubleSide": true,
         "weavePattern": "leather_grain",
         "patternScale": 18,
         "wearAmount": 0.25,
         "hasCustomEmblem": false,
         "emblemArtStyle": "emblem_patch",
-        "emblemArtBrief": "couro natural marrom camurça",
+        "emblemArtBrief": "couro natural verde escuro camurça",
         "emblemTitle": "",
         "emblemSubtitle": "",
         "emblemPlacement": "none",
@@ -842,7 +842,7 @@ _Nenhum acessório extra cadastrado neste projeto._
         "emblemDistress": 0,
         "emblemSvgMarkup": "",
         "mode": "ai_generated",
-        "prompt": "couro natural marrom camurça"
+        "prompt": "couro natural verde escuro camurça"
       },
       "exported_texture_path": "textures/mh_assets/asset_2548_albedo.png",
       "file_hashes_sha256": {
@@ -879,24 +879,24 @@ _Nenhum acessório extra cadastrado neste projeto._
         "reasons": [],
         "fitted_bbox_m": {
           "min": [
-            -0.236,
-            0.1,
-            -0.097
+            -0.219,
+            0.089,
+            -0.092
           ],
           "max": [
-            0.236,
-            1.081,
-            0.152
+            0.22,
+            1.04,
+            0.138
           ],
           "size": [
-            0.473,
-            0.98,
-            0.249
+            0.439,
+            0.951,
+            0.23
           ]
         },
-        "fitted_median_edge_m": 0.023,
-        "fitted_max_edge_m": 0.0621,
-        "fitted_long_edge_pct": 4.66,
+        "fitted_median_edge_m": 0.0212,
+        "fitted_max_edge_m": 0.0619,
+        "fitted_long_edge_pct": 6.31,
         "penetration_pct": 0,
         "degenerate_tri_pct": 0,
         "out_of_bounds_m": 0
@@ -1013,26 +1013,26 @@ _Nenhum acessório extra cadastrado neste projeto._
         "reasons": [],
         "fitted_bbox_m": {
           "min": [
-            -0.488,
-            1.088,
-            0.091
+            -0.446,
+            1.05,
+            0.086
           ],
           "max": [
-            0.488,
-            1.194,
-            0.185
+            0.446,
+            1.146,
+            0.171
           ],
           "size": [
-            0.977,
-            0.106,
-            0.093
+            0.892,
+            0.095,
+            0.085
           ]
         },
-        "fitted_median_edge_m": 0.0067,
-        "fitted_max_edge_m": 0.0099,
+        "fitted_median_edge_m": 0.0058,
+        "fitted_max_edge_m": 0.0089,
         "fitted_long_edge_pct": 0,
         "penetration_pct": 0,
-        "degenerate_tri_pct": 0.05,
+        "degenerate_tri_pct": 0.12,
         "out_of_bounds_m": 0
       },
       "source_mesh_stats": {
@@ -1149,24 +1149,24 @@ _Nenhum acessório extra cadastrado neste projeto._
         "reasons": [],
         "fitted_bbox_m": {
           "min": [
-            -0.168,
-            1.343,
-            -0.134
+            -0.159,
+            1.289,
+            -0.131
           ],
           "max": [
-            0.172,
-            1.835,
-            0.163
+            0.155,
+            1.754,
+            0.155
           ],
           "size": [
-            0.34,
-            0.492,
-            0.297
+            0.314,
+            0.465,
+            0.286
           ]
         },
-        "fitted_median_edge_m": 0.0219,
-        "fitted_max_edge_m": 0.0814,
-        "fitted_long_edge_pct": 7.57,
+        "fitted_median_edge_m": 0.0213,
+        "fitted_max_edge_m": 0.0764,
+        "fitted_long_edge_pct": 6.14,
         "penetration_pct": 0,
         "degenerate_tri_pct": 0,
         "out_of_bounds_m": 0
@@ -1271,35 +1271,35 @@ _Nenhum acessório extra cadastrado neste projeto._
   "project_accessories": [],
   "morphology_studio": {
     "gender": "female",
-    "height_m": 1.8,
-    "head_scale": 0.99,
-    "neck_length": 1.05,
-    "neck_thickness": 0.92,
-    "shoulder_width": 0.92,
-    "chest_volume": 0.7,
-    "bust_volume": 0.65,
+    "height_m": 1.72,
+    "head_scale": 1.05,
+    "neck_length": 1,
+    "neck_thickness": 0.85,
+    "shoulder_width": 0.88,
+    "chest_volume": 0.9,
+    "bust_volume": 0.55,
     "waist_width": 0.72,
     "hip_width": 0.95,
-    "glute_volume": 0.82,
-    "arm_length": 1.02,
-    "arm_thickness": 0.9,
-    "leg_length": 1.06,
-    "leg_thickness": 0.92,
-    "hand_scale": 0.95,
-    "foot_scale": 0.96,
-    "muscle_definition": 0.48,
-    "body_fat": 0.16,
-    "posture_slouch": 0.2,
-    "face_width": 0.96,
-    "jaw_width": 0.84,
+    "glute_volume": 0.9,
+    "arm_length": 1,
+    "arm_thickness": 0.8,
+    "leg_length": 1.05,
+    "leg_thickness": 0.85,
+    "hand_scale": 0.9,
+    "foot_scale": 0.9,
+    "muscle_definition": 0.35,
+    "body_fat": 0.15,
+    "posture_slouch": 0,
+    "face_width": 0.95,
+    "jaw_width": 0.78,
     "jaw_sharpness": 0.8,
-    "chin_length": 0.95,
-    "cheekbone_prominence": 0.85,
-    "cheek_hollow": 0.6,
+    "chin_length": 1,
+    "cheekbone_prominence": 0.9,
+    "cheek_hollow": 0.2,
     "brow_ridge": 0.5,
-    "eye_size": 1.05,
+    "eye_size": 1.1,
     "eye_spacing": 1,
-    "eye_tilt": 0.1,
+    "eye_tilt": 0,
     "eye_shape_preset": "default",
     "eye_opening": 0,
     "eye_upper_lid": 0,
@@ -1312,22 +1312,28 @@ _Nenhum acessório extra cadastrado neste projeto._
     "eye_depth": 0,
     "eye_bags": 0,
     "eye_vertical_pos": 0,
-    "nose_length": 0.98,
-    "nose_width": 1.08,
-    "nose_bridge": 0.95,
-    "mouth_width": 1.04,
-    "lip_fullness": 1.25,
-    "ear_size": 0.98,
+    "nose_length": 0.95,
+    "nose_width": 0.85,
+    "nose_bridge": 1,
+    "mouth_width": 0.9,
+    "lip_fullness": 1,
+    "ear_size": 1,
     "ear_pointiness": 0,
-    "skin_hex": "#6c3419",
-    "hair_hex": "#1B1716",
+    "snout_projection": 0,
+    "underbite_jaw": 0,
+    "torso_hunch": 0,
+    "beast_legs": 0,
+    "claw_length": 0,
+    "cartoon_taper": 0,
+    "skin_hex": "#080808",
+    "hair_hex": "#2B221E",
     "hair_accent_hex": "#3E332D",
     "hair_highlight_pattern": "mechas",
     "hair_highlight_intensity": 0.75,
     "hair_style": "bald",
-    "hair_volume": 0.85,
-    "eye_left_hex": "#03fc13",
-    "eye_right_hex": "#03fc13",
+    "hair_volume": 1,
+    "eye_left_hex": "#4A3728",
+    "eye_right_hex": "#4A3728",
     "eye_left_pack": "system_eye_materials01",
     "eye_left_texture": "grey_steel_eye.png",
     "eye_right_pack": "system_eye_materials01",
@@ -1337,8 +1343,8 @@ _Nenhum acessório extra cadastrado neste projeto._
     "underwear_style": "none",
     "facial_scar": 0,
     "facial_hair": 0,
-    "eyeliner_intensity": 0.7,
-    "noir_ink_crevice": 0.8
+    "eyeliner_intensity": 0.2,
+    "noir_ink_crevice": 0.5
   },
   "morphology_mpfb2_map": [
     {
@@ -1350,52 +1356,52 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "height_m",
-      "studio_value": 1.8,
+      "studio_value": 1.72,
       "status": "mpfb_macro",
       "mpfb_parameter": "macrodetails-height/Height",
-      "mpfb_value": "0.614 (180 cm)"
+      "mpfb_value": "0.474 (172 cm)"
     },
     {
       "studio_key": "muscle_definition",
-      "studio_value": 0.48,
+      "studio_value": 0.35,
       "status": "mpfb_macro",
       "mpfb_parameter": "macrodetails-universal/Muscle",
-      "mpfb_value": "0.480"
+      "mpfb_value": "0.350"
     },
     {
       "studio_key": "body_fat",
-      "studio_value": 0.16,
+      "studio_value": 0.15,
       "status": "mpfb_macro",
       "mpfb_parameter": "macrodetails-universal/Weight",
-      "mpfb_value": "0.320"
+      "mpfb_value": "0.313"
     },
     {
       "studio_key": "bust_volume",
-      "studio_value": 0.65,
+      "studio_value": 0.55,
       "status": "mpfb_macro",
       "mpfb_parameter": "breast/BreastSize (somente feminino)",
-      "mpfb_value": "0.650"
+      "mpfb_value": "0.550"
     },
     {
       "studio_key": "leg_length",
-      "studio_value": 1.06,
+      "studio_value": 1.05,
       "status": "mpfb_macro",
       "mpfb_parameter": "macrodetails-proportions/BodyProportions + legs/legs-scale-vert",
-      "mpfb_value": "0.566 (delta 0.21)"
+      "mpfb_value": "0.555 (delta 0.18)"
     },
     {
       "studio_key": "shoulder_width",
-      "studio_value": 0.92,
+      "studio_value": 0.88,
       "status": "mpfb_target",
       "mpfb_parameter": "shoulders/shoulders-dist-decr|incr",
-      "mpfb_value": "-0.286"
+      "mpfb_value": "-0.429"
     },
     {
       "studio_key": "chest_volume",
-      "studio_value": 0.7,
+      "studio_value": 0.9,
       "status": "mpfb_target",
       "mpfb_parameter": "torso/torso-scale-horiz + torso/torso-scale-depth",
-      "mpfb_value": "-1.000"
+      "mpfb_value": "-0.333"
     },
     {
       "studio_key": "waist_width",
@@ -1413,80 +1419,80 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "glute_volume",
-      "studio_value": 0.82,
-      "status": "mpfb_target",
-      "mpfb_parameter": "buttocks/buttocks-volume-decr|incr",
-      "mpfb_value": "-0.514"
-    },
-    {
-      "studio_key": "arm_length",
-      "studio_value": 1.02,
-      "status": "mpfb_target",
-      "mpfb_parameter": "armslegs/upperarm-length + lowerarm-length",
-      "mpfb_value": "0.080"
-    },
-    {
-      "studio_key": "arm_thickness",
       "studio_value": 0.9,
       "status": "mpfb_target",
-      "mpfb_parameter": "armslegs/upperarm-scale-depth + lowerarm-scale-depth",
-      "mpfb_value": "-0.333"
-    },
-    {
-      "studio_key": "leg_thickness",
-      "studio_value": 0.92,
-      "status": "mpfb_target",
-      "mpfb_parameter": "armslegs/upperleg-scale-depth + lowerleg-scale-depth",
-      "mpfb_value": "-0.267"
-    },
-    {
-      "studio_key": "hand_scale",
-      "studio_value": 0.95,
-      "status": "mpfb_target",
-      "mpfb_parameter": "armslegs/l-hand-scale + r-hand-scale",
-      "mpfb_value": "-0.200"
-    },
-    {
-      "studio_key": "foot_scale",
-      "studio_value": 0.96,
-      "status": "mpfb_target",
-      "mpfb_parameter": "armslegs/l-foot-scale + r-foot-scale",
-      "mpfb_value": "-0.160"
-    },
-    {
-      "studio_key": "neck_length",
-      "studio_value": 1.05,
-      "status": "mpfb_target",
-      "mpfb_parameter": "neck/neck-scale-vert-decr|incr",
-      "mpfb_value": "0.143"
-    },
-    {
-      "studio_key": "neck_thickness",
-      "studio_value": 0.92,
-      "status": "mpfb_target",
-      "mpfb_parameter": "neck/neck-scale-horiz + neck-scale-depth",
+      "mpfb_parameter": "buttocks/buttocks-volume-decr|incr",
       "mpfb_value": "-0.286"
     },
     {
+      "studio_key": "arm_length",
+      "studio_value": 1,
+      "status": "mpfb_target",
+      "mpfb_parameter": "armslegs/upperarm-length + lowerarm-length",
+      "mpfb_value": "0.000"
+    },
+    {
+      "studio_key": "arm_thickness",
+      "studio_value": 0.8,
+      "status": "mpfb_target",
+      "mpfb_parameter": "armslegs/upperarm-scale-depth + lowerarm-scale-depth",
+      "mpfb_value": "-0.667"
+    },
+    {
+      "studio_key": "leg_thickness",
+      "studio_value": 0.85,
+      "status": "mpfb_target",
+      "mpfb_parameter": "armslegs/upperleg-scale-depth + lowerleg-scale-depth",
+      "mpfb_value": "-0.500"
+    },
+    {
+      "studio_key": "hand_scale",
+      "studio_value": 0.9,
+      "status": "mpfb_target",
+      "mpfb_parameter": "armslegs/l-hand-scale + r-hand-scale",
+      "mpfb_value": "-0.400"
+    },
+    {
+      "studio_key": "foot_scale",
+      "studio_value": 0.9,
+      "status": "mpfb_target",
+      "mpfb_parameter": "armslegs/l-foot-scale + r-foot-scale",
+      "mpfb_value": "-0.400"
+    },
+    {
+      "studio_key": "neck_length",
+      "studio_value": 1,
+      "status": "mpfb_target",
+      "mpfb_parameter": "neck/neck-scale-vert-decr|incr",
+      "mpfb_value": "0.000"
+    },
+    {
+      "studio_key": "neck_thickness",
+      "studio_value": 0.85,
+      "status": "mpfb_target",
+      "mpfb_parameter": "neck/neck-scale-horiz + neck-scale-depth",
+      "mpfb_value": "-0.536"
+    },
+    {
       "studio_key": "head_scale",
-      "studio_value": 0.99,
+      "studio_value": 1.05,
       "status": "mpfb_target",
       "mpfb_parameter": "head/head-scale-decr|incr",
-      "mpfb_value": "-0.045"
+      "mpfb_value": "0.119"
     },
     {
       "studio_key": "face_width",
-      "studio_value": 0.96,
+      "studio_value": 0.95,
       "status": "mpfb_target",
       "mpfb_parameter": "head/head-scale-horiz-decr|incr",
-      "mpfb_value": "-0.160"
+      "mpfb_value": "-0.200"
     },
     {
       "studio_key": "jaw_width",
-      "studio_value": 0.84,
+      "studio_value": 0.78,
       "status": "mpfb_target",
       "mpfb_parameter": "chin/chin-jaw-width-decr|incr",
-      "mpfb_value": "-0.457"
+      "mpfb_value": "-0.629"
     },
     {
       "studio_key": "jaw_sharpness",
@@ -1497,24 +1503,24 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "chin_length",
-      "studio_value": 0.95,
+      "studio_value": 1,
       "status": "mpfb_target",
       "mpfb_parameter": "chin/chin-height-decr|incr",
-      "mpfb_value": "-0.143"
+      "mpfb_value": "0.000"
     },
     {
       "studio_key": "cheekbone_prominence",
-      "studio_value": 0.85,
+      "studio_value": 0.9,
       "status": "mpfb_target",
       "mpfb_parameter": "cheek/l-cheek-bones-decr|incr + r-cheek-bones",
-      "mpfb_value": "0.720"
+      "mpfb_value": "0.810"
     },
     {
       "studio_key": "cheek_hollow",
-      "studio_value": 0.6,
+      "studio_value": 0.2,
       "status": "mpfb_target",
       "mpfb_parameter": "cheek/l-cheek-inner-decr + r-cheek-inner-decr",
-      "mpfb_value": "-0.600"
+      "mpfb_value": "-0.200"
     },
     {
       "studio_key": "brow_ridge",
@@ -1525,10 +1531,10 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "eye_size",
-      "studio_value": 1.05,
+      "studio_value": 1.1,
       "status": "mpfb_target",
       "mpfb_parameter": "eyes/l-eye-scale + r-eye-scale",
-      "mpfb_value": "0.091"
+      "mpfb_value": "0.182"
     },
     {
       "studio_key": "eye_spacing",
@@ -1539,10 +1545,10 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "eye_tilt",
-      "studio_value": 0.1,
+      "studio_value": 0,
       "status": "mpfb_target",
       "mpfb_parameter": "eyes/l-eye-corner1-up|down + r-eye-corner1-up|down",
-      "mpfb_value": "0.100"
+      "mpfb_value": "0.000"
     },
     {
       "studio_key": "eye_opening",
@@ -1623,45 +1629,45 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "nose_length",
-      "studio_value": 0.98,
+      "studio_value": 0.95,
       "status": "mpfb_target",
       "mpfb_parameter": "nose/nose-scale-vert-decr|incr",
-      "mpfb_value": "-0.057"
+      "mpfb_value": "-0.143"
     },
     {
       "studio_key": "nose_width",
-      "studio_value": 1.08,
+      "studio_value": 0.85,
       "status": "mpfb_target",
       "mpfb_parameter": "nose/nose-scale-horiz-decr|incr",
-      "mpfb_value": "0.167"
+      "mpfb_value": "-0.429"
     },
     {
       "studio_key": "nose_bridge",
-      "studio_value": 0.95,
+      "studio_value": 1,
       "status": "mpfb_target",
       "mpfb_parameter": "nose/nose-hump-decr|incr",
-      "mpfb_value": "0.900"
+      "mpfb_value": "1.000"
     },
     {
       "studio_key": "mouth_width",
-      "studio_value": 1.04,
+      "studio_value": 0.9,
       "status": "mpfb_target",
       "mpfb_parameter": "mouth/mouth-scale-horiz-decr|incr",
-      "mpfb_value": "0.114"
+      "mpfb_value": "-0.333"
     },
     {
       "studio_key": "lip_fullness",
-      "studio_value": 1.25,
+      "studio_value": 1,
       "status": "mpfb_target",
       "mpfb_parameter": "mouth/mouth-upperlip-volume + mouth-lowerlip-volume",
-      "mpfb_value": "0.556"
+      "mpfb_value": "0.000"
     },
     {
       "studio_key": "ear_size",
-      "studio_value": 0.98,
+      "studio_value": 1,
       "status": "mpfb_target",
       "mpfb_parameter": "ears/l-ear-scale + r-ear-scale",
-      "mpfb_value": "-0.057"
+      "mpfb_value": "0.000"
     },
     {
       "studio_key": "ear_pointiness",
@@ -1672,14 +1678,14 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "posture_slouch",
-      "studio_value": 0.2,
+      "studio_value": 0,
       "status": "studio_only",
       "mpfb_parameter": "— (sem target MPFB2)",
       "mpfb_value": "N/A"
     },
     {
       "studio_key": "noir_ink_crevice",
-      "studio_value": 0.8,
+      "studio_value": 0.5,
       "status": "studio_only",
       "mpfb_parameter": "— (sem target MPFB2)",
       "mpfb_value": "N/A"
@@ -1693,7 +1699,7 @@ _Nenhum acessório extra cadastrado neste projeto._
     },
     {
       "studio_key": "eyeliner_intensity",
-      "studio_value": 0.7,
+      "studio_value": 0.2,
       "status": "studio_only",
       "mpfb_parameter": "— (overlay de textura facial)",
       "mpfb_value": "N/A"
@@ -1723,8 +1729,8 @@ _Nenhum acessório extra cadastrado neste projeto._
   "facial_expressions": {
     "blink": 0,
     "jaw_open": 0,
-    "smile": 0.35,
-    "frown_anger": 0.1,
+    "smile": 0.1,
+    "frown_anger": 0,
     "brow_tension": 0.35,
     "surprise": 0,
     "sneer": 0
@@ -1775,7 +1781,7 @@ _Nenhum acessório extra cadastrado neste projeto._
     "sculpt_deltas": {}
   },
   "scene_light": {
-    "azimuthDeg": -52,
+    "azimuthDeg": -134,
     "elevationDeg": 58,
     "intensity": 1.35,
     "color": "#FFB86B",
