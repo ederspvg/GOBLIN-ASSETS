@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "PE001",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1225.0,
+   995.0
+  ],
+  "poi_origem": "PC001",
+  "distancia_m": 75.0,
+  "media_entorno_m": 17.3,
+  "altitude_m": 39.8,
+  "declive": 0.136,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE002",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1155.0,
+   925.0
+  ],
+  "poi_origem": "PC001",
+  "distancia_m": 150.0,
+  "media_entorno_m": 17.3,
+  "altitude_m": 28.3,
+  "declive": 0.245,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE003",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1155.0,
+   1075.0
+  ],
+  "poi_origem": "PC001",
+  "distancia_m": 150.0,
+  "media_entorno_m": 17.3,
+  "altitude_m": 35.6,
+  "declive": 0.036,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE004",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1305.0,
+   855.0
+  ],
+  "poi_origem": "PC001",
+  "distancia_m": 225.0,
+  "media_entorno_m": 17.3,
+  "altitude_m": -21.3,
+  "declive": 0.275,
+  "classe_terreno": "abismo"
+ },
+ {
+  "id": "PE005",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1085.0,
+   855.0
+  ],
+  "poi_origem": "PC001",
+  "distancia_m": 225.0,
+  "media_entorno_m": 17.3,
+  "altitude_m": 6.6,
+  "declive": 0.723,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE006",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1465.0,
+   4485.0
+  ],
+  "poi_origem": "PC002",
+  "distancia_m": 75.0,
+  "media_entorno_m": 61.2,
+  "altitude_m": 63.1,
+  "declive": 0.172,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE007",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1305.0,
+   4405.0
+  ],
+  "poi_origem": "PC002",
+  "distancia_m": 75.0,
+  "media_entorno_m": 61.2,
+  "altitude_m": 48.7,
+  "declive": 0.162,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE008",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1535.0,
+   4405.0
+  ],
+  "poi_origem": "PC002",
+  "distancia_m": 150.0,
+  "media_entorno_m": 61.2,
+  "altitude_m": 52.4,
+  "declive": 0.043,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE009",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1165.0,
+   765.0
+  ],
+  "poi_origem": "PC004",
+  "distancia_m": 225.0,
+  "media_entorno_m": 9.4,
+  "altitude_m": -39.2,
+  "declive": 0.185,
+  "classe_terreno": "abismo"
+ },
+ {
+  "id": "PE010",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1085.0,
+   985.0
+  ],
+  "poi_origem": "PC004",
+  "distancia_m": 300.0,
+  "media_entorno_m": 9.4,
+  "altitude_m": 36.3,
+  "declive": 0.08,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE011",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1125.0,
+   3965.0
+  ],
+  "poi_origem": "PC005",
+  "distancia_m": 300.0,
+  "media_entorno_m": 30.5,
+  "altitude_m": 58.6,
+  "declive": 0.068,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE012",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   575.0,
+   3105.0
+  ],
+  "poi_origem": "PC006",
+  "distancia_m": 75.0,
+  "media_entorno_m": 49.5,
+  "altitude_m": 67.8,
+  "declive": 0.322,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE013",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   725.0,
+   3175.0
+  ],
+  "poi_origem": "PC006",
+  "distancia_m": 150.0,
+  "media_entorno_m": 49.5,
+  "altitude_m": 2.3,
+  "declive": 0.467,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE014",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   725.0,
+   3025.0
+  ],
+  "poi_origem": "PC006",
+  "distancia_m": 150.0,
+  "media_entorno_m": 49.5,
+  "altitude_m": 45.9,
+  "declive": 0.278,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE015",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   575.0,
+   3245.0
+  ],
+  "poi_origem": "PC006",
+  "distancia_m": 225.0,
+  "media_entorno_m": 49.5,
+  "altitude_m": 19.0,
+  "declive": 0.379,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE016",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   795.0,
+   3245.0
+  ],
+  "poi_origem": "PC006",
+  "distancia_m": 225.0,
+  "media_entorno_m": 49.5,
+  "altitude_m": -1.9,
+  "declive": 0.344,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE017",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   875.0,
+   3025.0
+  ],
+  "poi_origem": "PC006",
+  "distancia_m": 300.0,
+  "media_entorno_m": 49.5,
+  "altitude_m": -26.2,
+  "declive": 0.563,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE018",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   825.0,
+   705.0
+  ],
+  "poi_origem": "PC007",
+  "distancia_m": 75.0,
+  "media_entorno_m": 26.4,
+  "altitude_m": 15.4,
+  "declive": 0.332,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE019",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   975.0,
+   775.0
+  ],
+  "poi_origem": "PC007",
+  "distancia_m": 150.0,
+  "media_entorno_m": 26.4,
+  "altitude_m": 5.0,
+  "declive": 0.323,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE020",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   675.0,
+   775.0
+  ],
+  "poi_origem": "PC007",
+  "distancia_m": 150.0,
+  "media_entorno_m": 26.4,
+  "altitude_m": -4.9,
+  "declive": 0.22,
+  "classe_terreno": "abismo"
+ },
+ {
+  "id": "PE021",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   825.0,
+   845.0
+  ],
+  "poi_origem": "PC007",
+  "distancia_m": 225.0,
+  "media_entorno_m": 26.4,
+  "altitude_m": 19.9,
+  "declive": 0.426,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE022",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   605.0,
+   625.0
+  ],
+  "poi_origem": "PC007",
+  "distancia_m": 225.0,
+  "media_entorno_m": 26.4,
+  "altitude_m": 1.8,
+  "declive": 0.076,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE023",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1125.0,
+   625.0
+  ],
+  "poi_origem": "PC007",
+  "distancia_m": 300.0,
+  "media_entorno_m": 26.4,
+  "altitude_m": 16.8,
+  "declive": 0.339,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE024",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   605.0,
+   1135.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 75.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 44.6,
+  "declive": 0.102,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE025",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   685.0,
+   1055.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 75.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 45.9,
+  "declive": 0.054,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE026",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   605.0,
+   975.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 75.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 54.6,
+  "declive": 0.143,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE027",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   525.0,
+   1055.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 75.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 43.2,
+  "declive": 0.177,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE028",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   755.0,
+   1205.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 150.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 46.2,
+  "declive": 0.138,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE029",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   825.0,
+   1275.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 225.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 60.0,
+  "declive": 0.205,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE030",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   825.0,
+   1055.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 225.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 45.2,
+  "declive": 0.083,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE031",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   605.0,
+   1355.0
+  ],
+  "poi_origem": "PC008",
+  "distancia_m": 300.0,
+  "media_entorno_m": 44.6,
+  "altitude_m": 43.8,
+  "declive": 0.196,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE032",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   845.0,
+   3565.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 75.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 61.3,
+  "declive": 0.032,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE033",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   925.0,
+   3485.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 75.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 51.1,
+  "declive": 0.174,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE034",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   765.0,
+   3405.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 75.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 47.9,
+  "declive": 0.311,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE035",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   995.0,
+   3635.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 150.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 57.2,
+  "declive": 0.125,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE036",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   845.0,
+   3335.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 150.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 28.1,
+  "declive": 0.181,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE037",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   695.0,
+   3335.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 150.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 33.0,
+  "declive": 0.358,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE038",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   695.0,
+   3485.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 150.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 69.8,
+  "declive": 0.131,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE039",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   695.0,
+   3635.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 150.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 64.1,
+  "declive": 0.191,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE040",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   845.0,
+   3705.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 225.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 56.6,
+  "declive": 0.09,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE041",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1065.0,
+   3705.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 225.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 70.7,
+  "declive": 0.129,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE042",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   625.0,
+   3705.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 225.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 60.2,
+  "declive": 0.259,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE043",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   545.0,
+   3485.0
+  ],
+  "poi_origem": "PC009",
+  "distancia_m": 300.0,
+  "media_entorno_m": 47.0,
+  "altitude_m": 61.4,
+  "declive": 0.492,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE044",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1395.0,
+   2635.0
+  ],
+  "poi_origem": "PC010",
+  "distancia_m": 75.0,
+  "media_entorno_m": 61.0,
+  "altitude_m": 86.3,
+  "declive": 0.244,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE045",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1545.0,
+   2565.0
+  ],
+  "poi_origem": "PC010",
+  "distancia_m": 150.0,
+  "media_entorno_m": 61.0,
+  "altitude_m": 94.6,
+  "declive": 0.111,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE046",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1245.0,
+   2715.0
+  ],
+  "poi_origem": "PC010",
+  "distancia_m": 150.0,
+  "media_entorno_m": 61.0,
+  "altitude_m": 87.4,
+  "declive": 0.138,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE047",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1615.0,
+   2495.0
+  ],
+  "poi_origem": "PC010",
+  "distancia_m": 225.0,
+  "media_entorno_m": 61.0,
+  "altitude_m": 89.1,
+  "declive": 0.144,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE048",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1175.0,
+   2935.0
+  ],
+  "poi_origem": "PC010",
+  "distancia_m": 225.0,
+  "media_entorno_m": 61.0,
+  "altitude_m": 15.7,
+  "declive": 0.263,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE049",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1095.0,
+   2715.0
+  ],
+  "poi_origem": "PC010",
+  "distancia_m": 300.0,
+  "media_entorno_m": 61.0,
+  "altitude_m": 95.9,
+  "declive": 0.092,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE050",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   715.0,
+   1315.0
+  ],
+  "poi_origem": "PC012",
+  "distancia_m": 75.0,
+  "media_entorno_m": 45.9,
+  "altitude_m": 63.1,
+  "declive": 0.185,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE051",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   555.0,
+   1235.0
+  ],
+  "poi_origem": "PC012",
+  "distancia_m": 75.0,
+  "media_entorno_m": 45.9,
+  "altitude_m": 32.1,
+  "declive": 0.077,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE052",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   785.0,
+   1385.0
+  ],
+  "poi_origem": "PC012",
+  "distancia_m": 150.0,
+  "media_entorno_m": 45.9,
+  "altitude_m": 72.8,
+  "declive": 0.132,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE053",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   635.0,
+   1455.0
+  ],
+  "poi_origem": "PC012",
+  "distancia_m": 225.0,
+  "media_entorno_m": 45.9,
+  "altitude_m": 45.6,
+  "declive": 0.09,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE054",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1055.0,
+   4035.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 53.6,
+  "declive": 0.067,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE055",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   975.0,
+   3955.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 45.0,
+  "declive": 0.208,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE056",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   895.0,
+   4035.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 42.6,
+  "declive": 0.113,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE057",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   825.0,
+   3885.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 150.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 43.1,
+  "declive": 0.11,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE058",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1195.0,
+   4255.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 46.5,
+  "declive": 0.072,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE059",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1195.0,
+   4035.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 55.4,
+  "declive": 0.091,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE060",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   975.0,
+   3815.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 56.0,
+  "declive": 0.188,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE061",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   755.0,
+   3815.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 45.5,
+  "declive": 0.056,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE062",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   755.0,
+   4035.0
+  ],
+  "poi_origem": "PC013",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 47.3,
+  "declive": 0.016,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE063",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   965.0,
+   1795.0
+  ],
+  "poi_origem": "PC014",
+  "distancia_m": 150.0,
+  "media_entorno_m": 55.5,
+  "altitude_m": 66.6,
+  "declive": 0.418,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE064",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   895.0,
+   1725.0
+  ],
+  "poi_origem": "PC014",
+  "distancia_m": 225.0,
+  "media_entorno_m": 55.5,
+  "altitude_m": 28.2,
+  "declive": 0.581,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE065",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   895.0,
+   1945.0
+  ],
+  "poi_origem": "PC014",
+  "distancia_m": 225.0,
+  "media_entorno_m": 55.5,
+  "altitude_m": 42.4,
+  "declive": 0.166,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE066",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1435.0,
+   4395.0
+  ],
+  "poi_origem": "PC015",
+  "distancia_m": 225.0,
+  "media_entorno_m": 41.6,
+  "altitude_m": 50.7,
+  "declive": 0.109,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE067",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   845.0,
+   2045.0
+  ],
+  "poi_origem": "PC016",
+  "distancia_m": 75.0,
+  "media_entorno_m": 42.0,
+  "altitude_m": 32.4,
+  "declive": 0.052,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE068",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   775.0,
+   1815.0
+  ],
+  "poi_origem": "PC016",
+  "distancia_m": 150.0,
+  "media_entorno_m": 42.0,
+  "altitude_m": -0.2,
+  "declive": 0.546,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE069",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   775.0,
+   1965.0
+  ],
+  "poi_origem": "PC016",
+  "distancia_m": 150.0,
+  "media_entorno_m": 42.0,
+  "altitude_m": 34.3,
+  "declive": 0.035,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE070",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   705.0,
+   1745.0
+  ],
+  "poi_origem": "PC016",
+  "distancia_m": 225.0,
+  "media_entorno_m": 42.0,
+  "altitude_m": -45.6,
+  "declive": 0.237,
+  "classe_terreno": "abismo"
+ },
+ {
+  "id": "PE071",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   705.0,
+   2185.0
+  ],
+  "poi_origem": "PC016",
+  "distancia_m": 225.0,
+  "media_entorno_m": 42.0,
+  "altitude_m": 43.3,
+  "declive": 0.074,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE072",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   725.0,
+   3725.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 51.7,
+  "declive": 0.118,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE073",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   645.0,
+   3805.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 40.3,
+  "declive": 0.118,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE074",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   725.0,
+   3955.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 150.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 46.5,
+  "declive": 0.079,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE075",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   875.0,
+   3955.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 150.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 37.3,
+  "declive": 0.093,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE076",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   875.0,
+   3805.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 150.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 46.2,
+  "declive": 0.12,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE077",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   505.0,
+   3585.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 89.8,
+  "declive": 0.089,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE078",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   505.0,
+   3805.0
+  ],
+  "poi_origem": "PC018",
+  "distancia_m": 225.0,
+  "media_entorno_m": 52.9,
+  "altitude_m": 44.4,
+  "declive": 0.116,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE079",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1345.0,
+   4485.0
+  ],
+  "poi_origem": "PC019",
+  "distancia_m": 150.0,
+  "media_entorno_m": 60.8,
+  "altitude_m": 61.8,
+  "declive": 0.276,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE080",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1135.0,
+   3025.0
+  ],
+  "poi_origem": "PC021",
+  "distancia_m": 150.0,
+  "media_entorno_m": 35.0,
+  "altitude_m": 7.8,
+  "declive": 0.238,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE081",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1065.0,
+   2955.0
+  ],
+  "poi_origem": "PC021",
+  "distancia_m": 225.0,
+  "media_entorno_m": 35.0,
+  "altitude_m": -4.8,
+  "declive": 0.267,
+  "classe_terreno": "abismo"
+ },
+ {
+  "id": "PE082",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   985.0,
+   3175.0
+  ],
+  "poi_origem": "PC021",
+  "distancia_m": 300.0,
+  "media_entorno_m": 35.0,
+  "altitude_m": 19.4,
+  "declive": 0.369,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE083",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   845.0,
+   2895.0
+  ],
+  "poi_origem": "PC022",
+  "distancia_m": 75.0,
+  "media_entorno_m": 54.4,
+  "altitude_m": 52.3,
+  "declive": 0.729,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE084",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   915.0,
+   2815.0
+  ],
+  "poi_origem": "PC022",
+  "distancia_m": 150.0,
+  "media_entorno_m": 54.4,
+  "altitude_m": 79.0,
+  "declive": 0.644,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE085",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   985.0,
+   3035.0
+  ],
+  "poi_origem": "PC022",
+  "distancia_m": 225.0,
+  "media_entorno_m": 54.4,
+  "altitude_m": -17.1,
+  "declive": 0.662,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE086",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1065.0,
+   2815.0
+  ],
+  "poi_origem": "PC022",
+  "distancia_m": 300.0,
+  "media_entorno_m": 54.4,
+  "altitude_m": 63.2,
+  "declive": 0.507,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE087",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1325.0,
+   755.0
+  ],
+  "poi_origem": "PC023",
+  "distancia_m": 75.0,
+  "media_entorno_m": 12.0,
+  "altitude_m": -16.2,
+  "declive": 0.302,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE088",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1245.0,
+   915.0
+  ],
+  "poi_origem": "PC023",
+  "distancia_m": 75.0,
+  "media_entorno_m": 12.0,
+  "altitude_m": 16.2,
+  "declive": 0.511,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE089",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1655.0,
+   2295.0
+  ],
+  "poi_origem": "PC024",
+  "distancia_m": 300.0,
+  "media_entorno_m": 49.3,
+  "altitude_m": 81.7,
+  "declive": 0.39,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE090",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   945.0,
+   1115.0
+  ],
+  "poi_origem": "PC028",
+  "distancia_m": 75.0,
+  "media_entorno_m": 43.3,
+  "altitude_m": 47.3,
+  "declive": 0.048,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE091",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   865.0,
+   1195.0
+  ],
+  "poi_origem": "PC028",
+  "distancia_m": 75.0,
+  "media_entorno_m": 43.3,
+  "altitude_m": 47.3,
+  "declive": 0.115,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE092",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   725.0,
+   975.0
+  ],
+  "poi_origem": "PC028",
+  "distancia_m": 225.0,
+  "media_entorno_m": 43.3,
+  "altitude_m": 47.3,
+  "declive": 0.053,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE093",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   565.0,
+   2185.0
+  ],
+  "poi_origem": "PC029",
+  "distancia_m": 225.0,
+  "media_entorno_m": 54.0,
+  "altitude_m": 74.3,
+  "declive": 0.297,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE094",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1145.0,
+   4135.0
+  ],
+  "poi_origem": "PC030",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.4,
+  "altitude_m": 49.5,
+  "declive": 0.086,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE095",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1065.0,
+   3835.0
+  ],
+  "poi_origem": "PC030",
+  "distancia_m": 300.0,
+  "media_entorno_m": 52.4,
+  "altitude_m": 69.4,
+  "declive": 0.077,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE096",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   775.0,
+   1555.0
+  ],
+  "poi_origem": "PC031",
+  "distancia_m": 225.0,
+  "media_entorno_m": 31.2,
+  "altitude_m": -6.6,
+  "declive": 0.471,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE097",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   995.0,
+   1035.0
+  ],
+  "poi_origem": "PC031",
+  "distancia_m": 300.0,
+  "media_entorno_m": 31.2,
+  "altitude_m": 41.6,
+  "declive": 0.05,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE098",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1455.0,
+   2535.0
+  ],
+  "poi_origem": "PC032",
+  "distancia_m": 150.0,
+  "media_entorno_m": 57.0,
+  "altitude_m": 78.5,
+  "declive": 0.286,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE099",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1525.0,
+   2385.0
+  ],
+  "poi_origem": "PC032",
+  "distancia_m": 225.0,
+  "media_entorno_m": 57.0,
+  "altitude_m": 80.1,
+  "declive": 0.362,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE100",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   505.0,
+   3975.0
+  ],
+  "poi_origem": "PC035",
+  "distancia_m": 300.0,
+  "media_entorno_m": 63.0,
+  "altitude_m": 54.9,
+  "declive": 0.121,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE101",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   675.0,
+   2065.0
+  ],
+  "poi_origem": "PC036",
+  "distancia_m": 75.0,
+  "media_entorno_m": 44.1,
+  "altitude_m": 41.2,
+  "declive": 0.184,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE102",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   535.0,
+   1845.0
+  ],
+  "poi_origem": "PC036",
+  "distancia_m": 225.0,
+  "media_entorno_m": 44.1,
+  "altitude_m": 76.6,
+  "declive": 0.717,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE103",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   535.0,
+   2065.0
+  ],
+  "poi_origem": "PC036",
+  "distancia_m": 225.0,
+  "media_entorno_m": 44.1,
+  "altitude_m": 78.1,
+  "declive": 0.295,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE104",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1165.0,
+   2835.0
+  ],
+  "poi_origem": "PC039",
+  "distancia_m": 225.0,
+  "media_entorno_m": 30.8,
+  "altitude_m": 58.9,
+  "declive": 0.487,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE105",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1955.0,
+   2435.0
+  ],
+  "poi_origem": "PC041",
+  "distancia_m": 75.0,
+  "media_entorno_m": 59.4,
+  "altitude_m": 52.6,
+  "declive": 0.112,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE106",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1955.0,
+   2275.0
+  ],
+  "poi_origem": "PC041",
+  "distancia_m": 75.0,
+  "media_entorno_m": 59.4,
+  "altitude_m": 49.4,
+  "declive": 0.15,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE107",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1875.0,
+   2355.0
+  ],
+  "poi_origem": "PC041",
+  "distancia_m": 75.0,
+  "media_entorno_m": 59.4,
+  "altitude_m": 57.9,
+  "declive": 0.173,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE108",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1805.0,
+   2505.0
+  ],
+  "poi_origem": "PC041",
+  "distancia_m": 150.0,
+  "media_entorno_m": 59.4,
+  "altitude_m": 63.5,
+  "declive": 0.179,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE109",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1735.0,
+   2355.0
+  ],
+  "poi_origem": "PC041",
+  "distancia_m": 225.0,
+  "media_entorno_m": 59.4,
+  "altitude_m": 87.9,
+  "declive": 0.242,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE110",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1735.0,
+   2575.0
+  ],
+  "poi_origem": "PC041",
+  "distancia_m": 225.0,
+  "media_entorno_m": 59.4,
+  "altitude_m": 62.5,
+  "declive": 0.112,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE111",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1835.0,
+   2585.0
+  ],
+  "poi_origem": "PC042",
+  "distancia_m": 75.0,
+  "media_entorno_m": 64.8,
+  "altitude_m": 55.4,
+  "declive": 0.059,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE112",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   625.0,
+   3895.0
+  ],
+  "poi_origem": "PC043",
+  "distancia_m": 300.0,
+  "media_entorno_m": 53.3,
+  "altitude_m": 38.6,
+  "declive": 0.073,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE113",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   695.0,
+   675.0
+  ],
+  "poi_origem": "PC046",
+  "distancia_m": 75.0,
+  "media_entorno_m": 28.5,
+  "altitude_m": 2.5,
+  "declive": 0.207,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE114",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   555.0,
+   755.0
+  ],
+  "poi_origem": "PC046",
+  "distancia_m": 225.0,
+  "media_entorno_m": 28.5,
+  "altitude_m": 26.7,
+  "declive": 0.486,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE115",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1075.0,
+   755.0
+  ],
+  "poi_origem": "PC046",
+  "distancia_m": 300.0,
+  "media_entorno_m": 28.5,
+  "altitude_m": -28.5,
+  "declive": 0.374,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE116",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1575.0,
+   4485.0
+  ],
+  "poi_origem": "PC048",
+  "distancia_m": 150.0,
+  "media_entorno_m": 32.6,
+  "altitude_m": 53.9,
+  "declive": 0.086,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE117",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1715.0,
+   2475.0
+  ],
+  "poi_origem": "PC050",
+  "distancia_m": 75.0,
+  "media_entorno_m": 70.9,
+  "altitude_m": 82.0,
+  "declive": 0.283,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE118",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1945.0,
+   2555.0
+  ],
+  "poi_origem": "PC050",
+  "distancia_m": 150.0,
+  "media_entorno_m": 70.9,
+  "altitude_m": 55.3,
+  "declive": 0.03,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE119",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1645.0,
+   2405.0
+  ],
+  "poi_origem": "PC050",
+  "distancia_m": 150.0,
+  "media_entorno_m": 70.9,
+  "altitude_m": 104.7,
+  "declive": 0.122,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE120",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   625.0,
+   895.0
+  ],
+  "poi_origem": "PC052",
+  "distancia_m": 300.0,
+  "media_entorno_m": 25.9,
+  "altitude_m": 52.7,
+  "declive": 0.283,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE121",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   555.0,
+   1525.0
+  ],
+  "poi_origem": "PC053",
+  "distancia_m": 150.0,
+  "media_entorno_m": 40.7,
+  "altitude_m": 48.9,
+  "declive": 0.075,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE122",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   875.0,
+   975.0
+  ],
+  "poi_origem": "PC056",
+  "distancia_m": 75.0,
+  "media_entorno_m": 24.0,
+  "altitude_m": 48.5,
+  "declive": 0.071,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE123",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   575.0,
+   3385.0
+  ],
+  "poi_origem": "PC058",
+  "distancia_m": 150.0,
+  "media_entorno_m": 39.6,
+  "altitude_m": 1.8,
+  "declive": 0.608,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE124",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1025.0,
+   915.0
+  ],
+  "poi_origem": "PC059",
+  "distancia_m": 75.0,
+  "media_entorno_m": 25.4,
+  "altitude_m": 39.3,
+  "declive": 0.161,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE125",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   985.0,
+   2895.0
+  ],
+  "poi_origem": "PC061",
+  "distancia_m": 75.0,
+  "media_entorno_m": 34.1,
+  "altitude_m": 2.0,
+  "declive": 0.643,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE126",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   915.0,
+   3125.0
+  ],
+  "poi_origem": "PC061",
+  "distancia_m": 150.0,
+  "media_entorno_m": 34.1,
+  "altitude_m": -20.1,
+  "declive": 0.38,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE127",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   615.0,
+   1985.0
+  ],
+  "poi_origem": "PC067",
+  "distancia_m": 300.0,
+  "media_entorno_m": 55.9,
+  "altitude_m": 44.5,
+  "declive": 0.355,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE128",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   555.0,
+   3655.0
+  ],
+  "poi_origem": "PC068",
+  "distancia_m": 300.0,
+  "media_entorno_m": 49.1,
+  "altitude_m": 76.6,
+  "declive": 0.314,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE129",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   645.0,
+   3975.0
+  ],
+  "poi_origem": "PC070",
+  "distancia_m": 75.0,
+  "media_entorno_m": 51.9,
+  "altitude_m": 43.5,
+  "declive": 0.066,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE130",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1575.0,
+   2315.0
+  ],
+  "poi_origem": "PC071",
+  "distancia_m": 75.0,
+  "media_entorno_m": 72.9,
+  "altitude_m": 93.1,
+  "declive": 0.227,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE131",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1795.0,
+   2275.0
+  ],
+  "poi_origem": "PC073",
+  "distancia_m": 75.0,
+  "media_entorno_m": 55.2,
+  "altitude_m": 68.4,
+  "declive": 0.155,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE132",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   625.0,
+   1845.0
+  ],
+  "poi_origem": "PC075",
+  "distancia_m": 75.0,
+  "media_entorno_m": 40.5,
+  "altitude_m": 8.8,
+  "declive": 0.711,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE133",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   555.0,
+   1925.0
+  ],
+  "poi_origem": "PC075",
+  "distancia_m": 150.0,
+  "media_entorno_m": 40.5,
+  "altitude_m": 64.0,
+  "declive": 0.461,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE134",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   705.0,
+   1625.0
+  ],
+  "poi_origem": "PC075",
+  "distancia_m": 300.0,
+  "media_entorno_m": 40.5,
+  "altitude_m": -19.5,
+  "declive": 0.733,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE135",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1465.0,
+   2445.0
+  ],
+  "poi_origem": "PC078",
+  "distancia_m": 150.0,
+  "media_entorno_m": 77.1,
+  "altitude_m": 63.1,
+  "declive": 0.15,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE136",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   755.0,
+   3545.0
+  ],
+  "poi_origem": "PC081",
+  "distancia_m": 75.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 65.4,
+  "declive": 0.1,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE137",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   675.0,
+   3245.0
+  ],
+  "poi_origem": "PC081",
+  "distancia_m": 300.0,
+  "media_entorno_m": 52.1,
+  "altitude_m": 9.0,
+  "declive": 0.191,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE138",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   675.0,
+   3095.0
+  ],
+  "poi_origem": "PC083",
+  "distancia_m": 150.0,
+  "media_entorno_m": 21.9,
+  "altitude_m": 51.5,
+  "declive": 0.394,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE139",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1045.0,
+   3095.0
+  ],
+  "poi_origem": "PC083",
+  "distancia_m": 225.0,
+  "media_entorno_m": 21.9,
+  "altitude_m": 22.2,
+  "declive": 0.256,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE140",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1205.0,
+   675.0
+  ],
+  "poi_origem": "PC086",
+  "distancia_m": 75.0,
+  "media_entorno_m": 21.2,
+  "altitude_m": -0.2,
+  "declive": 0.465,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE141",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   725.0,
+   845.0
+  ],
+  "poi_origem": "PC092",
+  "distancia_m": 75.0,
+  "media_entorno_m": 32.0,
+  "altitude_m": 20.0,
+  "declive": 0.474,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE142",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   505.0,
+   925.0
+  ],
+  "poi_origem": "PC092",
+  "distancia_m": 300.0,
+  "media_entorno_m": 32.0,
+  "altitude_m": 68.4,
+  "declive": 0.084,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE143",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1265.0,
+   4175.0
+  ],
+  "poi_origem": "PC095",
+  "distancia_m": 75.0,
+  "media_entorno_m": 53.3,
+  "altitude_m": 47.8,
+  "declive": 0.055,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE144",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   1265.0,
+   4315.0
+  ],
+  "poi_origem": "PC095",
+  "distancia_m": 225.0,
+  "media_entorno_m": 53.3,
+  "altitude_m": 43.4,
+  "declive": 0.079,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE145",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   985.0,
+   2685.0
+  ],
+  "poi_origem": "PC096",
+  "distancia_m": 150.0,
+  "media_entorno_m": 63.1,
+  "altitude_m": 106.7,
+  "declive": 0.185,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE146",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   805.0,
+   1725.0
+  ],
+  "poi_origem": "PC100",
+  "distancia_m": 150.0,
+  "media_entorno_m": 29.0,
+  "altitude_m": -20.8,
+  "declive": 0.577,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE147",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   585.0,
+   1725.0
+  ],
+  "poi_origem": "PC101",
+  "distancia_m": 150.0,
+  "media_entorno_m": 26.3,
+  "altitude_m": 36.8,
+  "declive": 0.766,
+  "classe_terreno": "montanhoso"
+ },
+ {
+  "id": "PE148",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   915.0,
+   1865.0
+  ],
+  "poi_origem": "PC110",
+  "distancia_m": 225.0,
+  "media_entorno_m": 41.6,
+  "altitude_m": 46.3,
+  "declive": 0.295,
+  "classe_terreno": "ondulado"
+ },
+ {
+  "id": "PE149",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   525.0,
+   1435.0
+  ],
+  "poi_origem": "PC117",
+  "distancia_m": 150.0,
+  "media_entorno_m": 45.0,
+  "altitude_m": 37.6,
+  "declive": 0.112,
+  "classe_terreno": "planalto"
+ },
+ {
+  "id": "PE150",
+  "tipo": "ESPECIAL_PLANALTO",
+  "coordenada": [
+   935.0,
+   855.0
+  ],
+  "poi_origem": "PC119",
+  "distancia_m": 150.0,
+  "media_entorno_m": 24.1,
+  "altitude_m": 31.0,
+  "declive": 0.328,
+  "classe_terreno": "ondulado"
+ }
+]

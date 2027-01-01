@@ -1,0 +1,88 @@
+{
+ "etapa": "mapa de pixels 1 m (CityGenMapPlan etapa 10)",
+ "seed": 20261228,
+ "parametros": {
+  "detalhe_amplitude_m": 0.35,
+  "transicao_plataforma_m": 15.0,
+  "perimetro": false,
+  "perimetro_largura_m": 12.0
+ },
+ "grade": {
+  "largura_px": 5000,
+  "altura_px": 5000,
+  "px_por_metro": 1,
+  "linha0": "norte"
+ },
+ "pixels_por_classe": {
+  "fora_da_zona_urbana": 16375792,
+  "agua": 3277464,
+  "vazio_urbano": 1374478,
+  "rua": 1468651,
+  "ponte": 18904,
+  "lote_residencial_denso": 757488,
+  "lote_residencial": 683491,
+  "lote_comercial": 519611,
+  "lote_publico_grandes": 205908,
+  "lote_unico": 12587,
+  "lote_equipamento": 0,
+  "lote_abandonado": 28518,
+  "via_ferrea": 98868,
+  "lote_ferroviario": 26761,
+  "area_usina": 25171,
+  "bunker_superficie": 1574,
+  "trilha": 115190,
+  "camping": 8799,
+  "cabana_caca": 745
+ },
+ "validacao": {
+  "soma_classes_bate_grade": true,
+  "area_lotes_vetor_m2": 2201043.2,
+  "pixels_lote_raster": 2234364,
+  "altura_min_m": -126.84,
+  "altura_max_m": 398.17,
+  "altura_media_m": 92.27,
+  "rua_px_sobre_agua10m": 26837,
+  "rua_px_sobre_agua_desenhada": 5681,
+  "ponte_px_repintura_rua_x_agua": 18904,
+  "ponte_componentes_por_criterio": {
+   "topologico": 24,
+   "deck_eixo": 1,
+   "terminal": 1,
+   "largos_rejeitados": 1
+  },
+  "pontes_deck_etapa9": 4
+ },
+ "fidelidade_vetor_x_pixel": {
+  "lote_area_raster_vs_vetor_media_pct": 5.03,
+  "lote_area_raster_vs_vetor_max_pct": 42.86,
+  "centroides_na_classe_certa": "4421/4438",
+  "frentes_com_rua_amostra_em_rua": "3937/4293",
+  "sobreposicoes_primeira_pintura_px": {
+   "agua->rua": 24600,
+   "agua->via_ferrea": 14647,
+   "agua->area_usina": 3891,
+   "agua->trilha": 44,
+   "rua->lote_residencial_denso": 24896,
+   "rua->lote_residencial": 21668,
+   "rua->lote_comercial": 16140,
+   "rua->lote_publico_grandes": 6360,
+   "rua->lote_unico": 1366,
+   "rua->lote_abandonado": 127,
+   "rua->trilha": 7537,
+   "lote_residencial_denso->lote_abandonado": 3863,
+   "lote_residencial_denso->trilha": 1589,
+   "lote_residencial->lote_abandonado": 483,
+   "lote_residencial->trilha": 2857,
+   "lote_comercial->trilha": 676,
+   "lote_publico_grandes->trilha": 574,
+   "via_ferrea->area_usina": 187,
+   "via_ferrea->trilha": 207,
+   "lote_ferroviario->area_usina": 329,
+   "lote_ferroviario->trilha": 304,
+   "area_usina->trilha": 671,
+   "bunker_superficie->trilha": 41,
+   "trilha->camping": 6
+  }
+ },
+ "tempo_total_s": 15.5
+}

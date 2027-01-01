@@ -1,0 +1,78 @@
+{
+ "etapa": "redes de POIs (FLUXO_RERUN2 etapas 4-5)",
+ "seed": 20261228,
+ "ativo": true,
+ "pois_comuns": {
+  "quantidade_tipos": 9,
+  "minimo": 9,
+  "maximo": 16,
+  "total_planejado": 121,
+  "planejado_por_classe": {
+   "planalto": 91,
+   "ondulado": 24,
+   "abismo": 6
+  },
+  "planejado_por_tipo": {
+   "T01": 15,
+   "T02": 15,
+   "T03": 10,
+   "T04": 16,
+   "T05": 16,
+   "T06": 15,
+   "T07": 11,
+   "T08": 11,
+   "T09": 12
+  },
+  "gerado_por_tipo": {
+   "T01": 15,
+   "T02": 15,
+   "T03": 10,
+   "T04": 16,
+   "T05": 16,
+   "T06": 15,
+   "T07": 11,
+   "T08": 11,
+   "T09": 12
+  },
+  "gerado_por_classe": {
+   "planalto": 91,
+   "ondulado": 24,
+   "abismo": 6
+  },
+  "falhas_por_tipo": {
+   "T01": 0,
+   "T02": 0,
+   "T03": 0,
+   "T04": 0,
+   "T05": 0,
+   "T06": 0,
+   "T07": 0,
+   "T08": 0,
+   "T09": 0
+  },
+  "separacao_min_m": 120.0,
+  "pool_celulas": {
+   "planalto": 30771,
+   "ondulado": 12125,
+   "abismo": 1043
+  }
+ },
+ "pois_especiais": {
+  "candidatos_avaliados": 3388,
+  "rejeicoes": {
+   "fora_mapa_urbano": 335,
+   "em_agua": 263,
+   "margem_ciliar": 1792,
+   "fora_faixa_altimetrica": 0,
+   "duplicado_ou_proximo": 848
+  },
+  "janela_m": 500.0,
+  "passo_m": 75.0,
+  "raio_max_semeadura_m": 350.0,
+  "tolerancia_alt_m": 100.0,
+  "gerados": 150
+ },
+ "celula_m": 10.0,
+ "convencao": "coordenada canonica [x leste, y norte do sul] em metros",
+ "tempo_s": 0.3
+}

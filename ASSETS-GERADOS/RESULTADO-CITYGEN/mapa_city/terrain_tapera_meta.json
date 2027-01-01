@@ -1,0 +1,321 @@
+{
+ "fonte": "grade 40x40 CSV do Mestre (mapa-v2-relevo-legenda.csv)",
+ "semente": 7,
+ "grade_codigo": [
+  40,
+  40
+ ],
+ "tamanho_m": 5000.0,
+ "celula_m": 10.0,
+ "grade": [
+  500,
+  500
+ ],
+ "min_m": -125.2,
+ "max_m": 397.8,
+ "lagos": [
+  {
+   "celulas": 47,
+   "area_m2": 4700,
+   "toca_L": false,
+   "nivel_m": -8.0
+  },
+  {
+   "celulas": 325,
+   "area_m2": 32500,
+   "toca_L": false,
+   "nivel_m": 221.5
+  },
+  {
+   "celulas": 2,
+   "area_m2": 200,
+   "toca_L": false,
+   "nivel_m": -6.1
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": -6.1
+  },
+  {
+   "celulas": 6641,
+   "area_m2": 664100,
+   "toca_L": true,
+   "nivel_m": -6.1
+  },
+  {
+   "celulas": 544,
+   "area_m2": 54400,
+   "toca_L": false,
+   "nivel_m": 53.8
+  },
+  {
+   "celulas": 22,
+   "area_m2": 2200,
+   "toca_L": false,
+   "nivel_m": 137.4
+  },
+  {
+   "celulas": 3,
+   "area_m2": 300,
+   "toca_L": false,
+   "nivel_m": 103.1
+  },
+  {
+   "celulas": 219,
+   "area_m2": 21900,
+   "toca_L": false,
+   "nivel_m": 37.7
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": 103.1
+  },
+  {
+   "celulas": 89,
+   "area_m2": 8900,
+   "toca_L": false,
+   "nivel_m": 54.1
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": 37.7
+  },
+  {
+   "celulas": 108,
+   "area_m2": 10800,
+   "toca_L": false,
+   "nivel_m": 240.3
+  },
+  {
+   "celulas": 55,
+   "area_m2": 5500,
+   "toca_L": false,
+   "nivel_m": 65.4
+  },
+  {
+   "celulas": 353,
+   "area_m2": 35300,
+   "toca_L": false,
+   "nivel_m": 52.0
+  },
+  {
+   "celulas": 583,
+   "area_m2": 58300,
+   "toca_L": false,
+   "nivel_m": 43.2
+  },
+  {
+   "celulas": 48,
+   "area_m2": 4800,
+   "toca_L": false,
+   "nivel_m": 6.8
+  },
+  {
+   "celulas": 36,
+   "area_m2": 3600,
+   "toca_L": false,
+   "nivel_m": 144.1
+  },
+  {
+   "celulas": 183,
+   "area_m2": 18300,
+   "toca_L": false,
+   "nivel_m": 38.7
+  },
+  {
+   "celulas": 242,
+   "area_m2": 24200,
+   "toca_L": false,
+   "nivel_m": -4.0
+  },
+  {
+   "celulas": 38,
+   "area_m2": 3800,
+   "toca_L": false,
+   "nivel_m": 38.7
+  },
+  {
+   "celulas": 15,
+   "area_m2": 1500,
+   "toca_L": false,
+   "nivel_m": 46.8
+  },
+  {
+   "celulas": 12261,
+   "area_m2": 1226100,
+   "toca_L": true,
+   "nivel_m": -11.6
+  },
+  {
+   "celulas": 37,
+   "area_m2": 3700,
+   "toca_L": false,
+   "nivel_m": 238.9
+  },
+  {
+   "celulas": 127,
+   "area_m2": 12700,
+   "toca_L": false,
+   "nivel_m": 43.5
+  },
+  {
+   "celulas": 276,
+   "area_m2": 27600,
+   "toca_L": false,
+   "nivel_m": 44.9
+  },
+  {
+   "celulas": 287,
+   "area_m2": 28700,
+   "toca_L": false,
+   "nivel_m": 44.9
+  },
+  {
+   "celulas": 4574,
+   "area_m2": 457400,
+   "toca_L": true,
+   "nivel_m": -13.5
+  },
+  {
+   "celulas": 199,
+   "area_m2": 19900,
+   "toca_L": false,
+   "nivel_m": 47.4
+  },
+  {
+   "celulas": 139,
+   "area_m2": 13900,
+   "toca_L": false,
+   "nivel_m": 37.4
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": 38.5
+  },
+  {
+   "celulas": 139,
+   "area_m2": 13900,
+   "toca_L": false,
+   "nivel_m": 38.5
+  },
+  {
+   "celulas": 88,
+   "area_m2": 8800,
+   "toca_L": false,
+   "nivel_m": 63.5
+  },
+  {
+   "celulas": 181,
+   "area_m2": 18100,
+   "toca_L": false,
+   "nivel_m": 40.1
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": 38.5
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": -13.5
+  },
+  {
+   "celulas": 81,
+   "area_m2": 8100,
+   "toca_L": false,
+   "nivel_m": 238.0
+  },
+  {
+   "celulas": 31,
+   "area_m2": 3100,
+   "toca_L": false,
+   "nivel_m": -13.5
+  },
+  {
+   "celulas": 1,
+   "area_m2": 100,
+   "toca_L": false,
+   "nivel_m": -11.6
+  }
+ ],
+ "rios_celulas": 5301,
+ "rios_eixo_km": 26.0,
+ "nascentes_celulas": 30393,
+ "fluxo": {
+  "anel_borda_m": 500.0,
+  "montanha_min_m": 130.0,
+  "hidro_forca": 35.0,
+  "hidro_esquema": {
+   "ativo": true,
+   "chuva_unidades": 0.5249999999999999,
+   "nascente_min_m": 214.5,
+   "carve_factor": 0.35,
+   "carve_cap": 2.0999999999999996,
+   "lake_depth_min": 2.125,
+   "stream_core": 209.0,
+   "stream_dilate1": 637.5,
+   "stream_dilate2": 2125.0
+  },
+  "perfis_base_amp": {
+   "M": [
+    180.0,
+    18.0
+   ],
+   "O": [
+    105.0,
+    10.0
+   ],
+   "A": [
+    -80.0,
+    22.0
+   ],
+   "P": [
+    40.0,
+    8.0
+   ],
+   "L": [
+    -70.0,
+    5.0
+   ]
+  },
+  "faixa_por_codigo_m": {
+   "M": [
+    -87.7,
+    231.7,
+    397.8
+   ],
+   "O": [
+    -47.0,
+    86.9,
+    292.8
+   ],
+   "A": [
+    -116.7,
+    -9.1,
+    233.8
+   ],
+   "P": [
+    -54.0,
+    49.8,
+    283.0
+   ],
+   "L": [
+    -125.2,
+    -33.2,
+    122.1
+   ]
+  }
+ },
+ "tempo_total_s": 11.1
+}
